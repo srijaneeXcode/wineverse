@@ -1,0 +1,23 @@
+.banner-sec{
+    background:url("../image/aboutbanner.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-content > .title2{
+    font-size:70px;
+    font-weight:500;
+    color:#FFFFFF;
+    text-align:center;
+    margin-bottom: 0;
+}
+.about-content > .sub-txt{
+    font-size:28px;
+    color:#FFFFFF;
+    text-align: center;
+}

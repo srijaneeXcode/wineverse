@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wineverse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Beau+Rivage&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./Style/style.css" />
+  </head>
+  <body>
+    <!--Header section-->
+    <header>
+      <div class="container">
+        <nav>
+          <div class="navbar-brand">
+            <a class="brand-logo" href="index.html">
+              <img src="./image/navlogo.png" alt="brandlogo" />
+            </a>
+          </div>
+          <div class="menu">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+          <div class="navbar-collapsed">
+            <ul>
+              <li class="nav-items">
+                <a href="index.html" class="nav-links">HOME</a>
+              </li>
+              <li class="nav-items">
+                <a href="#" class="nav-links">ABOUT US</a>
+              </li>
+              <li class="nav-items">
+                <a href="#" class="nav-links">PRODUCT</a>
+              </li>
+              <li class="nav-items">
+                <a href="#" class="nav-links">BLOG</a>
+              </li>
+              <li class="nav-items">
+                <a href="#" class="nav-links">CONTACT</a>
+              </li>
+            </ul>
+            <div class="nav-btn">
+              <a href="#" class="login">LOGIN</a>
+              <div class="nav-icons">
+                <a href="#" class="search-icon">
+                  <svg
+                    width="27"
+                    height="27"
+                    viewBox="0 0 27 27"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12.0635 0C18.7283 0.000153485 24.126 5.41797 24.126 12.0947C24.1258 15.0735 23.0486 17.7991 21.2666 19.9072L26.6006 25.2559C26.9902 25.6469 26.9893 26.28 26.5986 26.6699C26.2076 27.0598 25.5746 27.0588 25.1846 26.668L19.8545 21.3232C17.7528 23.1087 15.0352 24.1884 12.0635 24.1885C5.39871 24.1885 0.000304559 18.7713 0 12.0947C0 5.41788 5.39852 8.52793e-06 12.0635 0ZM12.0635 2C6.50838 2.00001 2 6.51715 2 12.0947C2.0003 17.672 6.50857 22.1885 12.0635 22.1885C14.7927 22.1884 17.2669 21.0958 19.0801 19.3252C19.1075 19.2891 19.1379 19.2546 19.1709 19.2217C19.2021 19.1906 19.2346 19.1618 19.2686 19.1357C21.0349 17.3175 22.1258 14.8354 22.126 12.0947C22.126 6.51724 17.6184 2.00015 12.0635 2Z"
+                      fill="white"
+                    />
+                  </svg>
+                </a>
+                <a href="#" class="love-icon"
+                  ><svg
+                    width="28"
+                    height="27"
+                    viewBox="0 0 28 27"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M19.9053 0C20.9355 0 21.9539 0.221168 22.9004 0.647461C23.8464 1.07363 24.7006 1.69574 25.416 2.47363H25.417C26.1327 3.25141 26.6957 4.17091 27.0791 5.17676C27.4624 6.18256 27.6592 7.25831 27.6592 8.34277C27.6591 9.42708 27.4624 10.5031 27.0791 11.5088C26.7436 12.3887 26.2703 13.2026 25.6777 13.9131L25.417 14.2109L24.1152 15.626L14.5654 26.0088C14.3761 26.2143 14.1086 26.3311 13.8291 26.3311C13.5498 26.3309 13.2829 26.2142 13.0938 26.0088L3.54297 15.626L2.24219 14.2109C0.798661 12.6415 0.000127962 10.5292 0 8.34277C1.49843e-08 6.15629 0.798694 4.04316 2.24219 2.47363C3.68831 0.901642 5.66882 0.00114078 7.75293 0.000976562C9.83716 0.000976546 11.8174 0.901628 13.2637 2.47363L13.8291 3.08789L14.3945 2.47363C15.1098 1.69574 15.9643 1.07371 16.9102 0.647461C17.8566 0.22112 18.8751 0.000120315 19.9053 0ZM19.9053 2C19.1624 2.00012 18.424 2.15923 17.7324 2.4707C17.0404 2.78254 16.4045 3.24267 15.8662 3.82812L14.5654 5.24316C14.3761 5.44867 14.1086 5.56543 13.8291 5.56543C13.5499 5.56523 13.2829 5.44857 13.0938 5.24316L11.792 3.82812C10.7054 2.64689 9.25042 2.00098 7.75293 2.00098C6.25558 2.00114 4.80033 2.64695 3.71387 3.82812C2.62493 5.01222 2 6.63531 2 8.34277C2.00013 10.0501 2.62502 11.6725 3.71387 12.8564L5.01465 14.2715L13.8291 23.8535L22.6436 14.2715L23.9443 12.8564H23.9453C24.4839 12.2711 24.9154 11.5712 25.2109 10.7959C25.5065 10.0204 25.6591 9.18643 25.6592 8.34277C25.6592 7.49888 25.5066 6.66436 25.2109 5.88867C24.9153 5.11315 24.484 4.41354 23.9453 3.82812H23.9443C23.406 3.24259 22.7713 2.78253 22.0791 2.4707C21.3873 2.15914 20.6484 2 19.9053 2Z"
+                      fill="white"
+                    />
+                  </svg>
+                </a>
+                <a href="#" class="cart-btn"
+                  ><svg
+                    width="44"
+                    height="40"
+                    viewBox="0 0 44 40"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M16.0078 14.2656C17.1779 14.2657 18.3718 15.1183 18.3721 16.4521V16.6396H20.1016C21.0488 16.6397 21.981 16.9656 22.6875 17.5801C23.3982 18.1984 23.83 19.0697 23.8301 20.0127V36.626C23.83 37.5689 23.3981 38.4403 22.6875 39.0586C21.981 39.673 21.0487 39.9999 20.1016 40H3.72852C2.78135 39.9999 1.84905 39.6729 1.14258 39.0586C0.431976 38.4403 0.000123139 37.5689 0 36.626V20.0127C8.75481e-05 19.0697 0.431867 18.1984 1.14258 17.5801C1.84908 16.9656 2.78125 16.6397 3.72852 16.6396H5.45703V16.4521C5.45729 15.1185 6.65138 14.2659 7.82129 14.2656H16.0078ZM3.72852 18.6396C3.22854 18.6397 2.77195 18.8133 2.45508 19.0889C2.1428 19.3606 2.00009 19.6972 2 20.0127V36.626C2.00012 36.9414 2.14293 37.2782 2.45508 37.5498C2.77194 37.8253 3.22866 37.9999 3.72852 38H20.1016C20.6014 37.9999 21.0581 37.8253 21.375 37.5498C21.6871 37.2782 21.83 36.9414 21.8301 36.626V20.0127C21.83 19.6972 21.6872 19.3606 21.375 19.0889C21.0581 18.8133 20.6015 18.6397 20.1016 18.6396H18.3721V18.8252C18.3721 20.1593 17.178 21.0126 16.0078 21.0127H7.82129C6.65126 21.0124 5.45703 20.1591 5.45703 18.8252V18.6396H3.72852ZM7.82129 16.2656C7.67824 16.2658 7.57175 16.3168 7.5127 16.3682C7.45828 16.4157 7.45703 16.4476 7.45703 16.4521V18.8252C7.45703 18.8276 7.45612 18.8607 7.5127 18.9102C7.57175 18.9615 7.67824 19.0126 7.82129 19.0127H16.0078C16.151 19.0127 16.2573 18.9615 16.3164 18.9102C16.3734 18.8605 16.3721 18.8276 16.3721 18.8252V16.4521C16.3721 16.4476 16.3709 16.4157 16.3164 16.3682C16.2572 16.3169 16.1508 16.2657 16.0078 16.2656H7.82129Z"
+                      fill="white"
+                    />
+                    <ellipse
+                      cx="31.8301"
+                      cy="13"
+                      rx="12"
+                      ry="13"
+                      fill="#C0A483"
+                    />
+                    <path
+                      d="M32.0501 19.32C31.1007 19.32 30.3327 19.0907 29.7461 18.632C29.1701 18.1627 28.7541 17.5067 28.4981 16.664C28.2527 15.8213 28.1301 14.84 28.1301 13.72C28.1301 12.6 28.2527 11.6187 28.4981 10.776C28.7541 9.93333 29.1701 9.28267 29.7461 8.824C30.3327 8.35467 31.1007 8.12 32.0501 8.12C33.0101 8.12 33.7727 8.35467 34.3381 8.824C34.9141 9.28267 35.3301 9.93333 35.5861 10.776C35.8421 11.6187 35.9701 12.6 35.9701 13.72C35.9701 14.84 35.8421 15.8213 35.5861 16.664C35.3301 17.5067 34.9141 18.1627 34.3381 18.632C33.7727 19.0907 33.0101 19.32 32.0501 19.32ZM32.0501 18.664C32.8714 18.664 33.4367 18.2587 33.7461 17.448C34.0554 16.6373 34.2101 15.3947 34.2101 13.72C34.2101 12.0347 34.0554 10.792 33.7461 9.992C33.4367 9.18133 32.8714 8.776 32.0501 8.776C31.2287 8.776 30.6634 9.18133 30.3541 9.992C30.0447 10.792 29.8901 12.0347 29.8901 13.72C29.8901 15.3947 30.0447 16.6373 30.3541 17.448C30.6634 18.2587 31.2287 18.664 32.0501 18.664Z"
+                      fill="white"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!--Header Section ends here-->
+    <!--Banner section-->
+    <!--<section class="banner-sec">
+      <div class="container">
+        <div class="banner-content-box">
+          <h1 class="title1">Wine </h1>
+            <p class="from-para">FROM GERMANY</p>
+          <div class="banner-btn">
+            <a class="explore-btn" href="#"
+              >Explore Collection
+              <svg
+                width="17"
+                height="17"
+                viewBox="0 0 17 17"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="17" height="17" fill="url(#pattern0_20_10)" />
+                <defs>
+                  <pattern
+                    id="pattern0_20_10"
+                    patternContentUnits="objectBoundingBox"
+                    width="1"
+                    height="1"
+                  >
+                    <use
+                      xlink:href="#image0_20_10"
+                      transform="scale(0.0078125)"
+                    />
+                  </pattern>
+                  <image
+                    id="image0_20_10"
+                    width="128"
+                    height="128"
+                    preserveAspectRatio="none"
+                    xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAOxAAADsQH1g+1JAAAFHGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDI1LTA5LTA3VDE1OjMzOjAxKzA1OjMwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyNS0wOS0wN1QxNTozNDo0MCswNTozMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNS0wOS0wN1QxNTozNDo0MCswNTozMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo5MzJmNmY1ZS1kZWUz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"
+                  />
+                </defs>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="banner-slide-image">
+          <img src="./image/bannerslide.png" alt="slideimage"/>
+        </div>
+      </div>
+    </section>!-->
+    <!-- BANNER SECTION -->
+    <section class="hero-banner">
+      <div class="container">
+        <div class="hero-content">
+          <!-- <div class="hero-left">
+            <img src="./assets/images/banner-mg2.png" alt="Wine Bottle" />
+          </div> -->
+
+          <div class="hero-center">
+            <h1 class="title1">Wine</h1>
+            <h2 class="title2">FROM GERMANY</h2>
+            <a href="#" class="btn-secondary"
+              >Explore Collection
+              <svg
+                width="17"
+                height="17"
+                viewBox="0 0 17 17"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="17" height="17" fill="url(#pattern0_20_10)" />
+                <defs>
+                  <pattern
+                    id="pattern0_20_10"
+                    patternContentUnits="objectBoundingBox"
+                    width="1"
+                    height="1"
+                  >
+                    <use
+                      xlink:href="#image0_20_10"
+                      transform="scale(0.0078125)"
+                    />
+                  </pattern>
+                  <image
+                    id="image0_20_10"
+                    width="128"
+                    height="128"
+                    preserveAspectRatio="none"
+                    xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAOxAAADsQH1g+1JAAAFHGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDI1LTA5LTA3VDE1OjMzOjAxKzA1OjMwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyNS0wOS0wN1QxNTozNDo0MCswNTozMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNS0wOS0wN1QxNTozNDo0MCswNTozMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo5MzJmNmY1ZS1kZWUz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"
+                  />
+                </defs>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Banner section ends here-->
+    <!--Feature Section ends here-->
+    <!--<section class="feature-sec">
+      <div class="container">
+        <div class="row">
+          <div class="col-4">
+            <div class="feature-box">
+              <div class="feature-box-border">
+                <div class="feature-box-content">
+                  <p>No Commitment</p>
+                  <h3 class="title3">WINE IN TIME CLUB</h3>
+                  <a class="join-btn" href="#">JOIN NOW</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="feature-box">
+              <div class="feature-box-border">
+                <div class="feature-box-content">
+                  <p>No Commitment</p>
+                  <h3 class="title3">WINE IN TIME CLUB</h2>
+                  <a class="join-btn" href="#">JOIN NOW</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="feature-box">
+              <div class="feature-box-border">
+                <div class="feature-box-content">
+                  <p>No Commitment</p>
+                  <h3 class="title3">WINE IN TIME CLUB</h2>
+                  <a class="join-btn" href="#">JOIN NOW</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>!-->
+    <section class="feature-sec">
+      <div class="container">
+        <div class="features">
+          <div class="row">
+            <div class="col-4">
+              <div class="feature-content feature-1">
+                <div class="feature-inner">
+                  <span>No Commitment</span>
+                  <h3 class="title3">Wine In Time Club</h3>
+                  <a href="#">Join Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-4">
+              <div class="feature-content feature-2">
+                <div class="feature-inner">
+                  <span>No Commitment</span>
+                  <h3 class="title3">Wine In Time Club</h3>
+                  <a href="#">Join Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-4">
+              <div class="feature-content feature-3">
+                <div class="feature-inner">
+                  <span>No Commitment</span>
+                  <h3 class="title3">Wine In Time Club</h3>
+                  <a href="#">Join Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Feature section ends here-->
+    <!--popular section-->
+    <section class="popular-sec">
+      <div class="container">
+        <div class="popular-heading">
+          <h2 class="title2">POPULAR CATEGORIES</h2>
+        </div>
+        <div class="row">
+          <div class="col-2">
+            <div class="popular-box">
+              <div class="bottle-image">
+                <img src="./image/popular1.png" alt="popular-box" />
+              </div>
+              <p class="popular-content">HALF BOTTLES</p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="popular-box">
+              <div class="bottle-image">
+                <img src="./image/popular1.png" alt="popular-box" />
+              </div>
+              <p class="popular-content">HALF BOTTLES</p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="popular-box">
+              <div class="bottle-image">
+                <img src="./image/popular1.png" alt="popular-box" />
+              </div>
+              <p class="popular-content">HALF BOTTLES</p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="popular-box">
+              <div class="bottle-image">
+                <img src="./image/popular1.png" alt="popular-box" />
+              </div>
+              <p class="popular-content">HALF BOTTLES</p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="popular-box">
+              <div class="bottle-image">
+                <img src="./image/popular1.png" alt="popular-box" />
+              </div>
+              <p class="popular-content">HALF BOTTLES</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Popular section ends here-->
+    <!--Special Section-->
+    <section class="special-sec">
+      <div class="container">
+        <div class="row">
+          <div class="col-7">
+            <div class="special-left-content">
+              <div class="specialimage">
+                <img src="./image/specialimage.png" alt="specialimage" />
+                <div class="wineimage">
+                  <img src="./image/wine.png" alt="wineimage" />
+                </div>
+                <div class="special-txt">
+                  <img src="./image/Special.png" alt="special-txt"/>
+                </div>
+              </div>
+
+              <div class="special-text">Special</div>
+            </div>
+          </div>
+          <div class="col-5">
+            <div class="excellence-content">
+              <h2 class="title2">Itallian Bubbles par excellence</h2>
+              <p class="excellent-txt">
+                16.5% Alchohol level<br />
+                6g/L Acidity<br />
+                Nullam quis ante. Pellentesque libero tortor, tincidunt et,
+                tinciduntamet est.in hac habitasse<br />
+                platea distumst. Praesent nec nisl a purus blandit viverra
+              </p>
+              <div class="shopnow">
+                <a class="shopnow-btn">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Special section ends here-->
+    <section class="recomendation-sec">
+      <div class="container">
+        <div class="recomandation-heading">
+          <h2 class="title2">RECOMMENDATIONS</h2>
+        </div>
+        <div class="row">
+          <div class="col-3">
+            <div class="recommendation-card">
+              <div class="card-image">
+                <img src="./image/card1.png" />
+                <div class="hot">Hot</div>
+              </div>
+              
+              <div class="card-content">
+                <div class="review-icon">
+                  <svg
+                    width="99"
+                    height="18"
+                    viewBox="0 0 99 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M17.0703 9.99219L14.4922 12.4922L15.1172 16.0469C15.1172 16.0859 15.1172 16.0859 15.1172 16.125C15.1172 16.3984 14.9219 16.5938 14.6484 16.5938C14.5703 16.5938 14.4922 16.5938 14.4141 16.5547L11.25 14.875L8.04688 16.5547C7.96875 16.5938 7.89062 16.5938 7.8125 16.5938C7.53906 16.5938 7.34375 16.3984 7.34375 16.125C7.34375 16.0859 7.34375 16.0859 7.34375 16.0469L7.96875 12.4922L5.39062 9.99219C5.3125 9.91406 5.23438 9.79688 5.23438 9.64062C5.23438 9.40625 5.42969 9.21094 5.66406 9.17188L9.21875 8.66406L10.8203 5.42188C10.8984 5.26562 11.0547 5.1875 11.25 5.1875C11.4062 5.1875 11.5625 5.26562 11.6406 5.42188L13.2422 8.66406L16.8359 9.17188C17.0312 9.21094 17.2266 9.40625 17.2266 9.64062C17.2266 9.79688 17.1484 9.91406 17.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M37.0703 9.99219L34.4922 12.4922L35.1172 16.0469C35.1172 16.0859 35.1172 16.0859 35.1172 16.125C35.1172 16.3984 34.9219 16.5938 34.6484 16.5938C34.5703 16.5938 34.4922 16.5938 34.4141 16.5547L31.25 14.875L28.0469 16.5547C27.9688 16.5938 27.8906 16.5938 27.8125 16.5938C27.5391 16.5938 27.3438 16.3984 27.3438 16.125C27.3438 16.0859 27.3438 16.0859 27.3438 16.0469L27.9688 12.4922L25.3906 9.99219C25.3125 9.91406 25.2344 9.79688 25.2344 9.64062C25.2344 9.40625 25.4297 9.21094 25.6641 9.17188L29.2188 8.66406L30.8203 5.42188C30.8984 5.26562 31.0547 5.1875 31.25 5.1875C31.4062 5.1875 31.5625 5.26562 31.6406 5.42188L33.2422 8.66406L36.8359 9.17188C37.0312 9.21094 37.2266 9.40625 37.2266 9.64062C37.2266 9.79688 37.1484 9.91406 37.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M57.0703 9.99219L54.4922 12.4922L55.1172 16.0469C55.1172 16.0859 55.1172 16.0859 55.1172 16.125C55.1172 16.3984 54.9219 16.5938 54.6484 16.5938C54.5703 16.5938 54.4922 16.5938 54.4141 16.5547L51.25 14.875L48.0469 16.5547C47.9688 16.5938 47.8906 16.5938 47.8125 16.5938C47.5391 16.5938 47.3438 16.3984 47.3438 16.125C47.3438 16.0859 47.3438 16.0859 47.3438 16.0469L47.9688 12.4922L45.3906 9.99219C45.3125 9.91406 45.2344 9.79688 45.2344 9.64062C45.2344 9.40625 45.4297 9.21094 45.6641 9.17188L49.2188 8.66406L50.8203 5.42188C50.8984 5.26562 51.0547 5.1875 51.25 5.1875C51.4062 5.1875 51.5625 5.26562 51.6406 5.42188L53.2422 8.66406L56.8359 9.17188C57.0312 9.21094 57.2266 9.40625 57.2266 9.64062C57.2266 9.79688 57.1484 9.91406 57.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M77.0703 9.99219L74.4922 12.4922L75.1172 16.0469C75.1172 16.0859 75.1172 16.0859 75.1172 16.125C75.1172 16.3984 74.9219 16.5938 74.6484 16.5938C74.5703 16.5938 74.4922 16.5938 74.4141 16.5547L71.25 14.875L68.0469 16.5547C67.9688 16.5938 67.8906 16.5938 67.8125 16.5938C67.5391 16.5938 67.3438 16.3984 67.3438 16.125C67.3438 16.0859 67.3438 16.0859 67.3438 16.0469L67.9688 12.4922L65.3906 9.99219C65.3125 9.91406 65.2344 9.79688 65.2344 9.64062C65.2344 9.40625 65.4297 9.21094 65.6641 9.17188L69.2188 8.66406L70.8203 5.42188C70.8984 5.26562 71.0547 5.1875 71.25 5.1875C71.4062 5.1875 71.5625 5.26562 71.6406 5.42188L73.2422 8.66406L76.8359 9.17188C77.0312 9.21094 77.2266 9.40625 77.2266 9.64062C77.2266 9.79688 77.1484 9.91406 77.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M97.0703 9.99219L94.4922 12.4922L95.1172 16.0469C95.1172 16.0859 95.1172 16.0859 95.1172 16.125C95.1172 16.3984 94.9219 16.5938 94.6484 16.5938C94.5703 16.5938 94.4922 16.5938 94.4141 16.5547L91.25 14.875L88.0469 16.5547C87.9688 16.5938 87.8906 16.5938 87.8125 16.5938C87.5391 16.5938 87.3438 16.3984 87.3438 16.125C87.3438 16.0859 87.3438 16.0859 87.3438 16.0469L87.9688 12.4922L85.3906 9.99219C85.3125 9.91406 85.2344 9.79688 85.2344 9.64062C85.2344 9.40625 85.4297 9.21094 85.6641 9.17188L89.2188 8.66406L90.8203 5.42188C90.8984 5.26562 91.0547 5.1875 91.25 5.1875C91.4062 5.1875 91.5625 5.26562 91.6406 5.42188L93.2422 8.66406L96.8359 9.17188C97.0312 9.21094 97.2266 9.40625 97.2266 9.64062C97.2266 9.79688 97.1484 9.91406 97.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                  </svg>(1 review)
+                </div>
+                <div class="card-desc">IN HAC HABITASSE PLATEA DICTUMST TEMPOR VET </div>
+                <div class="price">$100.00</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="recommendation-card">
+              <div class="card-image">
+                <img src="./image/card2.png" />
+                <div class="hot">Hot</div>
+              </div>
+              <div class="card-content">
+                <div class="review-icon">
+                  <svg
+                    width="99"
+                    height="18"
+                    viewBox="0 0 99 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M17.0703 9.99219L14.4922 12.4922L15.1172 16.0469C15.1172 16.0859 15.1172 16.0859 15.1172 16.125C15.1172 16.3984 14.9219 16.5938 14.6484 16.5938C14.5703 16.5938 14.4922 16.5938 14.4141 16.5547L11.25 14.875L8.04688 16.5547C7.96875 16.5938 7.89062 16.5938 7.8125 16.5938C7.53906 16.5938 7.34375 16.3984 7.34375 16.125C7.34375 16.0859 7.34375 16.0859 7.34375 16.0469L7.96875 12.4922L5.39062 9.99219C5.3125 9.91406 5.23438 9.79688 5.23438 9.64062C5.23438 9.40625 5.42969 9.21094 5.66406 9.17188L9.21875 8.66406L10.8203 5.42188C10.8984 5.26562 11.0547 5.1875 11.25 5.1875C11.4062 5.1875 11.5625 5.26562 11.6406 5.42188L13.2422 8.66406L16.8359 9.17188C17.0312 9.21094 17.2266 9.40625 17.2266 9.64062C17.2266 9.79688 17.1484 9.91406 17.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M37.0703 9.99219L34.4922 12.4922L35.1172 16.0469C35.1172 16.0859 35.1172 16.0859 35.1172 16.125C35.1172 16.3984 34.9219 16.5938 34.6484 16.5938C34.5703 16.5938 34.4922 16.5938 34.4141 16.5547L31.25 14.875L28.0469 16.5547C27.9688 16.5938 27.8906 16.5938 27.8125 16.5938C27.5391 16.5938 27.3438 16.3984 27.3438 16.125C27.3438 16.0859 27.3438 16.0859 27.3438 16.0469L27.9688 12.4922L25.3906 9.99219C25.3125 9.91406 25.2344 9.79688 25.2344 9.64062C25.2344 9.40625 25.4297 9.21094 25.6641 9.17188L29.2188 8.66406L30.8203 5.42188C30.8984 5.26562 31.0547 5.1875 31.25 5.1875C31.4062 5.1875 31.5625 5.26562 31.6406 5.42188L33.2422 8.66406L36.8359 9.17188C37.0312 9.21094 37.2266 9.40625 37.2266 9.64062C37.2266 9.79688 37.1484 9.91406 37.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M57.0703 9.99219L54.4922 12.4922L55.1172 16.0469C55.1172 16.0859 55.1172 16.0859 55.1172 16.125C55.1172 16.3984 54.9219 16.5938 54.6484 16.5938C54.5703 16.5938 54.4922 16.5938 54.4141 16.5547L51.25 14.875L48.0469 16.5547C47.9688 16.5938 47.8906 16.5938 47.8125 16.5938C47.5391 16.5938 47.3438 16.3984 47.3438 16.125C47.3438 16.0859 47.3438 16.0859 47.3438 16.0469L47.9688 12.4922L45.3906 9.99219C45.3125 9.91406 45.2344 9.79688 45.2344 9.64062C45.2344 9.40625 45.4297 9.21094 45.6641 9.17188L49.2188 8.66406L50.8203 5.42188C50.8984 5.26562 51.0547 5.1875 51.25 5.1875C51.4062 5.1875 51.5625 5.26562 51.6406 5.42188L53.2422 8.66406L56.8359 9.17188C57.0312 9.21094 57.2266 9.40625 57.2266 9.64062C57.2266 9.79688 57.1484 9.91406 57.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M77.0703 9.99219L74.4922 12.4922L75.1172 16.0469C75.1172 16.0859 75.1172 16.0859 75.1172 16.125C75.1172 16.3984 74.9219 16.5938 74.6484 16.5938C74.5703 16.5938 74.4922 16.5938 74.4141 16.5547L71.25 14.875L68.0469 16.5547C67.9688 16.5938 67.8906 16.5938 67.8125 16.5938C67.5391 16.5938 67.3438 16.3984 67.3438 16.125C67.3438 16.0859 67.3438 16.0859 67.3438 16.0469L67.9688 12.4922L65.3906 9.99219C65.3125 9.91406 65.2344 9.79688 65.2344 9.64062C65.2344 9.40625 65.4297 9.21094 65.6641 9.17188L69.2188 8.66406L70.8203 5.42188C70.8984 5.26562 71.0547 5.1875 71.25 5.1875C71.4062 5.1875 71.5625 5.26562 71.6406 5.42188L73.2422 8.66406L76.8359 9.17188C77.0312 9.21094 77.2266 9.40625 77.2266 9.64062C77.2266 9.79688 77.1484 9.91406 77.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M97.0703 9.99219L94.4922 12.4922L95.1172 16.0469C95.1172 16.0859 95.1172 16.0859 95.1172 16.125C95.1172 16.3984 94.9219 16.5938 94.6484 16.5938C94.5703 16.5938 94.4922 16.5938 94.4141 16.5547L91.25 14.875L88.0469 16.5547C87.9688 16.5938 87.8906 16.5938 87.8125 16.5938C87.5391 16.5938 87.3438 16.3984 87.3438 16.125C87.3438 16.0859 87.3438 16.0859 87.3438 16.0469L87.9688 12.4922L85.3906 9.99219C85.3125 9.91406 85.2344 9.79688 85.2344 9.64062C85.2344 9.40625 85.4297 9.21094 85.6641 9.17188L89.2188 8.66406L90.8203 5.42188C90.8984 5.26562 91.0547 5.1875 91.25 5.1875C91.4062 5.1875 91.5625 5.26562 91.6406 5.42188L93.2422 8.66406L96.8359 9.17188C97.0312 9.21094 97.2266 9.40625 97.2266 9.64062C97.2266 9.79688 97.1484 9.91406 97.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                  </svg>(1 review)
+                </div>
+                <div class="card-desc">IN HAC HABITASSE PLATEA DICTUMST TEMPOR VET </div>
+                <div class="price">$100.00</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="recommendation-card">
+              <div class="card-image">
+                <img src="./image/card3.png" />
+                <div class="hot">Hot</div>
+              </div>
+              <div class="card-content">
+                <div class="review-icon">
+                  <svg
+                    width="99"
+                    height="18"
+                    viewBox="0 0 99 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M17.0703 9.99219L14.4922 12.4922L15.1172 16.0469C15.1172 16.0859 15.1172 16.0859 15.1172 16.125C15.1172 16.3984 14.9219 16.5938 14.6484 16.5938C14.5703 16.5938 14.4922 16.5938 14.4141 16.5547L11.25 14.875L8.04688 16.5547C7.96875 16.5938 7.89062 16.5938 7.8125 16.5938C7.53906 16.5938 7.34375 16.3984 7.34375 16.125C7.34375 16.0859 7.34375 16.0859 7.34375 16.0469L7.96875 12.4922L5.39062 9.99219C5.3125 9.91406 5.23438 9.79688 5.23438 9.64062C5.23438 9.40625 5.42969 9.21094 5.66406 9.17188L9.21875 8.66406L10.8203 5.42188C10.8984 5.26562 11.0547 5.1875 11.25 5.1875C11.4062 5.1875 11.5625 5.26562 11.6406 5.42188L13.2422 8.66406L16.8359 9.17188C17.0312 9.21094 17.2266 9.40625 17.2266 9.64062C17.2266 9.79688 17.1484 9.91406 17.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M37.0703 9.99219L34.4922 12.4922L35.1172 16.0469C35.1172 16.0859 35.1172 16.0859 35.1172 16.125C35.1172 16.3984 34.9219 16.5938 34.6484 16.5938C34.5703 16.5938 34.4922 16.5938 34.4141 16.5547L31.25 14.875L28.0469 16.5547C27.9688 16.5938 27.8906 16.5938 27.8125 16.5938C27.5391 16.5938 27.3438 16.3984 27.3438 16.125C27.3438 16.0859 27.3438 16.0859 27.3438 16.0469L27.9688 12.4922L25.3906 9.99219C25.3125 9.91406 25.2344 9.79688 25.2344 9.64062C25.2344 9.40625 25.4297 9.21094 25.6641 9.17188L29.2188 8.66406L30.8203 5.42188C30.8984 5.26562 31.0547 5.1875 31.25 5.1875C31.4062 5.1875 31.5625 5.26562 31.6406 5.42188L33.2422 8.66406L36.8359 9.17188C37.0312 9.21094 37.2266 9.40625 37.2266 9.64062C37.2266 9.79688 37.1484 9.91406 37.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M57.0703 9.99219L54.4922 12.4922L55.1172 16.0469C55.1172 16.0859 55.1172 16.0859 55.1172 16.125C55.1172 16.3984 54.9219 16.5938 54.6484 16.5938C54.5703 16.5938 54.4922 16.5938 54.4141 16.5547L51.25 14.875L48.0469 16.5547C47.9688 16.5938 47.8906 16.5938 47.8125 16.5938C47.5391 16.5938 47.3438 16.3984 47.3438 16.125C47.3438 16.0859 47.3438 16.0859 47.3438 16.0469L47.9688 12.4922L45.3906 9.99219C45.3125 9.91406 45.2344 9.79688 45.2344 9.64062C45.2344 9.40625 45.4297 9.21094 45.6641 9.17188L49.2188 8.66406L50.8203 5.42188C50.8984 5.26562 51.0547 5.1875 51.25 5.1875C51.4062 5.1875 51.5625 5.26562 51.6406 5.42188L53.2422 8.66406L56.8359 9.17188C57.0312 9.21094 57.2266 9.40625 57.2266 9.64062C57.2266 9.79688 57.1484 9.91406 57.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M77.0703 9.99219L74.4922 12.4922L75.1172 16.0469C75.1172 16.0859 75.1172 16.0859 75.1172 16.125C75.1172 16.3984 74.9219 16.5938 74.6484 16.5938C74.5703 16.5938 74.4922 16.5938 74.4141 16.5547L71.25 14.875L68.0469 16.5547C67.9688 16.5938 67.8906 16.5938 67.8125 16.5938C67.5391 16.5938 67.3438 16.3984 67.3438 16.125C67.3438 16.0859 67.3438 16.0859 67.3438 16.0469L67.9688 12.4922L65.3906 9.99219C65.3125 9.91406 65.2344 9.79688 65.2344 9.64062C65.2344 9.40625 65.4297 9.21094 65.6641 9.17188L69.2188 8.66406L70.8203 5.42188C70.8984 5.26562 71.0547 5.1875 71.25 5.1875C71.4062 5.1875 71.5625 5.26562 71.6406 5.42188L73.2422 8.66406L76.8359 9.17188C77.0312 9.21094 77.2266 9.40625 77.2266 9.64062C77.2266 9.79688 77.1484 9.91406 77.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M97.0703 9.99219L94.4922 12.4922L95.1172 16.0469C95.1172 16.0859 95.1172 16.0859 95.1172 16.125C95.1172 16.3984 94.9219 16.5938 94.6484 16.5938C94.5703 16.5938 94.4922 16.5938 94.4141 16.5547L91.25 14.875L88.0469 16.5547C87.9688 16.5938 87.8906 16.5938 87.8125 16.5938C87.5391 16.5938 87.3438 16.3984 87.3438 16.125C87.3438 16.0859 87.3438 16.0859 87.3438 16.0469L87.9688 12.4922L85.3906 9.99219C85.3125 9.91406 85.2344 9.79688 85.2344 9.64062C85.2344 9.40625 85.4297 9.21094 85.6641 9.17188L89.2188 8.66406L90.8203 5.42188C90.8984 5.26562 91.0547 5.1875 91.25 5.1875C91.4062 5.1875 91.5625 5.26562 91.6406 5.42188L93.2422 8.66406L96.8359 9.17188C97.0312 9.21094 97.2266 9.40625 97.2266 9.64062C97.2266 9.79688 97.1484 9.91406 97.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                  </svg>(1 review)
+                </div>
+                <div class="card-desc">IN HAC HABITASSE PLATEA DICTUMST TEMPOR VET </div>
+                <div class="price">$100.00</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="recommendation-card">
+              <div class="card-image">
+                <img src="./image/card4.png" />
+                <div class="hot">Hot</div>
+              </div>
+              <div class="card-content">
+                <div class="review-icon">
+                  <svg
+                    width="99"
+                    height="18"
+                    viewBox="0 0 99 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M17.0703 9.99219L14.4922 12.4922L15.1172 16.0469C15.1172 16.0859 15.1172 16.0859 15.1172 16.125C15.1172 16.3984 14.9219 16.5938 14.6484 16.5938C14.5703 16.5938 14.4922 16.5938 14.4141 16.5547L11.25 14.875L8.04688 16.5547C7.96875 16.5938 7.89062 16.5938 7.8125 16.5938C7.53906 16.5938 7.34375 16.3984 7.34375 16.125C7.34375 16.0859 7.34375 16.0859 7.34375 16.0469L7.96875 12.4922L5.39062 9.99219C5.3125 9.91406 5.23438 9.79688 5.23438 9.64062C5.23438 9.40625 5.42969 9.21094 5.66406 9.17188L9.21875 8.66406L10.8203 5.42188C10.8984 5.26562 11.0547 5.1875 11.25 5.1875C11.4062 5.1875 11.5625 5.26562 11.6406 5.42188L13.2422 8.66406L16.8359 9.17188C17.0312 9.21094 17.2266 9.40625 17.2266 9.64062C17.2266 9.79688 17.1484 9.91406 17.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M37.0703 9.99219L34.4922 12.4922L35.1172 16.0469C35.1172 16.0859 35.1172 16.0859 35.1172 16.125C35.1172 16.3984 34.9219 16.5938 34.6484 16.5938C34.5703 16.5938 34.4922 16.5938 34.4141 16.5547L31.25 14.875L28.0469 16.5547C27.9688 16.5938 27.8906 16.5938 27.8125 16.5938C27.5391 16.5938 27.3438 16.3984 27.3438 16.125C27.3438 16.0859 27.3438 16.0859 27.3438 16.0469L27.9688 12.4922L25.3906 9.99219C25.3125 9.91406 25.2344 9.79688 25.2344 9.64062C25.2344 9.40625 25.4297 9.21094 25.6641 9.17188L29.2188 8.66406L30.8203 5.42188C30.8984 5.26562 31.0547 5.1875 31.25 5.1875C31.4062 5.1875 31.5625 5.26562 31.6406 5.42188L33.2422 8.66406L36.8359 9.17188C37.0312 9.21094 37.2266 9.40625 37.2266 9.64062C37.2266 9.79688 37.1484 9.91406 37.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M57.0703 9.99219L54.4922 12.4922L55.1172 16.0469C55.1172 16.0859 55.1172 16.0859 55.1172 16.125C55.1172 16.3984 54.9219 16.5938 54.6484 16.5938C54.5703 16.5938 54.4922 16.5938 54.4141 16.5547L51.25 14.875L48.0469 16.5547C47.9688 16.5938 47.8906 16.5938 47.8125 16.5938C47.5391 16.5938 47.3438 16.3984 47.3438 16.125C47.3438 16.0859 47.3438 16.0859 47.3438 16.0469L47.9688 12.4922L45.3906 9.99219C45.3125 9.91406 45.2344 9.79688 45.2344 9.64062C45.2344 9.40625 45.4297 9.21094 45.6641 9.17188L49.2188 8.66406L50.8203 5.42188C50.8984 5.26562 51.0547 5.1875 51.25 5.1875C51.4062 5.1875 51.5625 5.26562 51.6406 5.42188L53.2422 8.66406L56.8359 9.17188C57.0312 9.21094 57.2266 9.40625 57.2266 9.64062C57.2266 9.79688 57.1484 9.91406 57.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M77.0703 9.99219L74.4922 12.4922L75.1172 16.0469C75.1172 16.0859 75.1172 16.0859 75.1172 16.125C75.1172 16.3984 74.9219 16.5938 74.6484 16.5938C74.5703 16.5938 74.4922 16.5938 74.4141 16.5547L71.25 14.875L68.0469 16.5547C67.9688 16.5938 67.8906 16.5938 67.8125 16.5938C67.5391 16.5938 67.3438 16.3984 67.3438 16.125C67.3438 16.0859 67.3438 16.0859 67.3438 16.0469L67.9688 12.4922L65.3906 9.99219C65.3125 9.91406 65.2344 9.79688 65.2344 9.64062C65.2344 9.40625 65.4297 9.21094 65.6641 9.17188L69.2188 8.66406L70.8203 5.42188C70.8984 5.26562 71.0547 5.1875 71.25 5.1875C71.4062 5.1875 71.5625 5.26562 71.6406 5.42188L73.2422 8.66406L76.8359 9.17188C77.0312 9.21094 77.2266 9.40625 77.2266 9.64062C77.2266 9.79688 77.1484 9.91406 77.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M97.0703 9.99219L94.4922 12.4922L95.1172 16.0469C95.1172 16.0859 95.1172 16.0859 95.1172 16.125C95.1172 16.3984 94.9219 16.5938 94.6484 16.5938C94.5703 16.5938 94.4922 16.5938 94.4141 16.5547L91.25 14.875L88.0469 16.5547C87.9688 16.5938 87.8906 16.5938 87.8125 16.5938C87.5391 16.5938 87.3438 16.3984 87.3438 16.125C87.3438 16.0859 87.3438 16.0859 87.3438 16.0469L87.9688 12.4922L85.3906 9.99219C85.3125 9.91406 85.2344 9.79688 85.2344 9.64062C85.2344 9.40625 85.4297 9.21094 85.6641 9.17188L89.2188 8.66406L90.8203 5.42188C90.8984 5.26562 91.0547 5.1875 91.25 5.1875C91.4062 5.1875 91.5625 5.26562 91.6406 5.42188L93.2422 8.66406L96.8359 9.17188C97.0312 9.21094 97.2266 9.40625 97.2266 9.64062C97.2266 9.79688 97.1484 9.91406 97.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                  </svg>(1 review)
+                </div>
+                <div class="card-desc">IN HAC HABITASSE PLATEA DICTUMST TEMPOR VET </div>
+                <div class="price">$100.00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Recommendation Section ends here-->
+    <!--Offer Section-->
+    <!-- OFFER SECTION -->
+    <section class="offer-section">
+      <div class="container">
+        <div class="row">
+          <!-- Left Offer -->
+          <div class="col-6">
+            <div class="offer-card offer-left">
+              <div class="offer-content">
+                <h2 class="title2">NEW CUSTOMER?</h2>
+                <p>
+                  To get you started, we're offering $40 off your first order
+                  plus FREE delivery
+                </p>
+                <a href="#" class="btn-secondary"
+                  >WELCOME OFFER
+                  <svg
+                    width="17"
+                    height="17"
+                    viewBox="0 0 17 17"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                  >
+                    <rect width="17" height="17" fill="url(#pattern0_20_10)" />
+                    <defs>
+                      <pattern
+                        id="pattern0_20_10"
+                        patternContentUnits="objectBoundingBox"
+                        width="1"
+                        height="1"
+                      >
+                        <use
+                          xlink:href="#image0_20_10"
+                          transform="scale(0.0078125)"
+                        />
+                      </pattern>
+                      <image
+                        id="image0_20_10"
+                        width="128"
+                        height="128"
+                        preserveAspectRatio="none"
+                        xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAOxAAADsQH1g+1JAAAFHGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDI1LTA5LTA3VDE1OjMzOjAxKzA1OjMwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyNS0wOS0wN1QxNTozNDo0MCswNTozMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNS0wOS0wN1QxNTozNDo0MCswNTozMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo5MzJmNmY1ZS1kZWUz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"
+                      />
+                    </defs>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Offer -->
+          <div class="col-6">
+            <div class="offer-card offer-right">
+              <div class="offer-content">
+                <h2 class="title2">MIXED WINE CASES</h2>
+                <p>
+                  Our popular Pre-mixed wine cases cater for all tastes and
+                  budgets
+                </p>
+                <a href="#" class="btn-secondary"
+                  >SHOP NOW
+                  <svg
+                    width="17"
+                    height="17"
+                    viewBox="0 0 17 17"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                  >
+                    <rect width="17" height="17" fill="url(#pattern0_20_10)" />
+                    <defs>
+                      <pattern
+                        id="pattern0_20_10"
+                        patternContentUnits="objectBoundingBox"
+                        width="1"
+                        height="1"
+                      >
+                        <use
+                          xlink:href="#image0_20_10"
+                          transform="scale(0.0078125)"
+                        />
+                      </pattern>
+                      <image
+                        id="image0_20_10"
+                        width="128"
+                        height="128"
+                        preserveAspectRatio="none"
+                        xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAOxAAADsQH1g+1JAAAFHGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDI1LTA5LTA3VDE1OjMzOjAxKzA1OjMwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyNS0wOS0wN1QxNTozNDo0MCswNTozMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNS0wOS0wN1QxNTozNDo0MCswNTozMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo5MzJmNmY1ZS1kZWUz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"
+                      />
+                    </defs>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Offer Section Ends Here-->
+    <!--Tranding Section-->
+    <section class="recomendation-sec">
+      <div class="container">
+        <div class="recomandation-heading">
+          <h2 class="title2">Trending Products</h2>
+        </div>
+        <div class="row">
+          <div class="col-3">
+            <div class="tranding-card">
+              <div class="card-image">
+                <img src="./image/card1.png" />
+                <div class="eye-icon">
+                  <svg width="25" height="17" viewBox="0 0 25 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12.4971 0C16.4895 8.32492e-05 19.5915 1.913 21.6553 3.75781C22.691 4.68372 23.484 5.60807 24.0186 6.30176C24.2864 6.64929 24.4905 6.94169 24.6299 7.14941C24.6995 7.25321 24.7539 7.33576 24.791 7.39453C24.8096 7.42391 24.8237 7.44801 24.834 7.46484C24.8391 7.47317 24.8436 7.48027 24.8467 7.48535C24.8481 7.48771 24.8496 7.48959 24.8506 7.49121L24.8516 7.49316L24.8525 7.49414C24.8527 7.49457 24.8447 7.50035 23.9941 8.00781L24.8525 8.52051L24.8516 8.52148L24.8506 8.52344C24.8496 8.52513 24.8482 8.52775 24.8467 8.53027C24.8436 8.53538 24.8391 8.54241 24.834 8.55078C24.8237 8.56757 24.8094 8.59096 24.791 8.62012C24.7539 8.67889 24.6996 8.76234 24.6299 8.86621C24.4905 9.0739 24.2862 9.36561 24.0186 9.71289C23.484 10.4066 22.6911 11.3308 21.6553 12.2568C19.5915 14.1017 16.4896 16.0146 12.4971 16.0146C8.50449 16.0146 5.40268 14.1017 3.33887 12.2568C2.30303 11.3309 1.51018 10.4066 0.975586 9.71289C0.707792 9.36538 0.502708 9.07394 0.363281 8.86621C0.293547 8.76231 0.240245 8.67891 0.203125 8.62012C0.184706 8.59095 0.170471 8.56759 0.160156 8.55078C0.155033 8.54243 0.150554 8.53539 0.147461 8.53027C0.145923 8.52773 0.144584 8.52516 0.143555 8.52344L0.142578 8.52148L0.141602 8.52051L1 8.00781C0.141223 7.49546 0.141377 7.49452 0.141602 7.49414L0.142578 7.49316L0.143555 7.49121C0.144535 7.4896 0.146051 7.48768 0.147461 7.48535C0.150549 7.48025 0.155046 7.47317 0.160156 7.46484C0.170484 7.448 0.184599 7.42387 0.203125 7.39453C0.240196 7.33583 0.293791 7.25296 0.363281 7.14941C0.502708 6.94168 0.707798 6.64926 0.975586 6.30176C1.51018 5.60808 2.30319 4.68366 3.33887 3.75781C5.40269 1.91302 8.50465 0 12.4971 0ZM12.4971 2C9.17367 2 6.5265 3.59024 4.6709 5.24902C3.7472 6.07478 3.03747 6.9033 2.55957 7.52344C2.41991 7.70467 2.30071 7.86776 2.20215 8.00684C2.3009 8.14621 2.41948 8.3104 2.55957 8.49219C3.03743 9.11229 3.74729 9.93992 4.6709 10.7656C6.5265 12.4244 9.17365 14.0146 12.4971 14.0146C15.8203 14.0146 18.4667 12.4244 20.3223 10.7656C21.246 9.93982 21.9567 9.11234 22.4346 8.49219C22.5745 8.3106 22.6923 8.1461 22.791 8.00684C22.6925 7.86785 22.5741 7.7045 22.4346 7.52344C21.9567 6.90327 21.246 6.07484 20.3223 5.24902C18.4667 3.59035 15.8202 2.00008 12.4971 2ZM12.4971 4.37988C14.6082 4.38 16.6328 5.84611 16.6328 8.00781C16.6327 10.1694 14.6081 11.6356 12.4971 11.6357C10.3859 11.6357 8.36148 10.1695 8.36133 8.00781C8.36133 5.84603 10.3858 4.37988 12.4971 4.37988ZM12.4971 6.37988C11.1449 6.37988 10.3613 7.26699 10.3613 8.00781C10.3615 8.74859 11.145 9.63574 12.4971 9.63574C13.8489 9.63563 14.6326 8.74854 14.6328 8.00781C14.6328 7.26703 13.8491 6.38 12.4971 6.37988ZM1 8.00781L0.141602 8.51953C-0.0466428 8.20393 -0.0466781 7.8107 0.141602 7.49512L1 8.00781ZM24.8525 7.49512C25.0408 7.81063 25.0407 8.20398 24.8525 8.51953L23.9941 8.00781L24.8525 7.49512Z" fill="white"/>
+                  </svg>
+                </div>
+                
+               
+              </div>
+              
+              <div class="card-content">
+                <div class="review-icon">
+                  <svg
+                    width="99"
+                    height="18"
+                    viewBox="0 0 99 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M17.0703 9.99219L14.4922 12.4922L15.1172 16.0469C15.1172 16.0859 15.1172 16.0859 15.1172 16.125C15.1172 16.3984 14.9219 16.5938 14.6484 16.5938C14.5703 16.5938 14.4922 16.5938 14.4141 16.5547L11.25 14.875L8.04688 16.5547C7.96875 16.5938 7.89062 16.5938 7.8125 16.5938C7.53906 16.5938 7.34375 16.3984 7.34375 16.125C7.34375 16.0859 7.34375 16.0859 7.34375 16.0469L7.96875 12.4922L5.39062 9.99219C5.3125 9.91406 5.23438 9.79688 5.23438 9.64062C5.23438 9.40625 5.42969 9.21094 5.66406 9.17188L9.21875 8.66406L10.8203 5.42188C10.8984 5.26562 11.0547 5.1875 11.25 5.1875C11.4062 5.1875 11.5625 5.26562 11.6406 5.42188L13.2422 8.66406L16.8359 9.17188C17.0312 9.21094 17.2266 9.40625 17.2266 9.64062C17.2266 9.79688 17.1484 9.91406 17.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M37.0703 9.99219L34.4922 12.4922L35.1172 16.0469C35.1172 16.0859 35.1172 16.0859 35.1172 16.125C35.1172 16.3984 34.9219 16.5938 34.6484 16.5938C34.5703 16.5938 34.4922 16.5938 34.4141 16.5547L31.25 14.875L28.0469 16.5547C27.9688 16.5938 27.8906 16.5938 27.8125 16.5938C27.5391 16.5938 27.3438 16.3984 27.3438 16.125C27.3438 16.0859 27.3438 16.0859 27.3438 16.0469L27.9688 12.4922L25.3906 9.99219C25.3125 9.91406 25.2344 9.79688 25.2344 9.64062C25.2344 9.40625 25.4297 9.21094 25.6641 9.17188L29.2188 8.66406L30.8203 5.42188C30.8984 5.26562 31.0547 5.1875 31.25 5.1875C31.4062 5.1875 31.5625 5.26562 31.6406 5.42188L33.2422 8.66406L36.8359 9.17188C37.0312 9.21094 37.2266 9.40625 37.2266 9.64062C37.2266 9.79688 37.1484 9.91406 37.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M57.0703 9.99219L54.4922 12.4922L55.1172 16.0469C55.1172 16.0859 55.1172 16.0859 55.1172 16.125C55.1172 16.3984 54.9219 16.5938 54.6484 16.5938C54.5703 16.5938 54.4922 16.5938 54.4141 16.5547L51.25 14.875L48.0469 16.5547C47.9688 16.5938 47.8906 16.5938 47.8125 16.5938C47.5391 16.5938 47.3438 16.3984 47.3438 16.125C47.3438 16.0859 47.3438 16.0859 47.3438 16.0469L47.9688 12.4922L45.3906 9.99219C45.3125 9.91406 45.2344 9.79688 45.2344 9.64062C45.2344 9.40625 45.4297 9.21094 45.6641 9.17188L49.2188 8.66406L50.8203 5.42188C50.8984 5.26562 51.0547 5.1875 51.25 5.1875C51.4062 5.1875 51.5625 5.26562 51.6406 5.42188L53.2422 8.66406L56.8359 9.17188C57.0312 9.21094 57.2266 9.40625 57.2266 9.64062C57.2266 9.79688 57.1484 9.91406 57.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M77.0703 9.99219L74.4922 12.4922L75.1172 16.0469C75.1172 16.0859 75.1172 16.0859 75.1172 16.125C75.1172 16.3984 74.9219 16.5938 74.6484 16.5938C74.5703 16.5938 74.4922 16.5938 74.4141 16.5547L71.25 14.875L68.0469 16.5547C67.9688 16.5938 67.8906 16.5938 67.8125 16.5938C67.5391 16.5938 67.3438 16.3984 67.3438 16.125C67.3438 16.0859 67.3438 16.0859 67.3438 16.0469L67.9688 12.4922L65.3906 9.99219C65.3125 9.91406 65.2344 9.79688 65.2344 9.64062C65.2344 9.40625 65.4297 9.21094 65.6641 9.17188L69.2188 8.66406L70.8203 5.42188C70.8984 5.26562 71.0547 5.1875 71.25 5.1875C71.4062 5.1875 71.5625 5.26562 71.6406 5.42188L73.2422 8.66406L76.8359 9.17188C77.0312 9.21094 77.2266 9.40625 77.2266 9.64062C77.2266 9.79688 77.1484 9.91406 77.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M97.0703 9.99219L94.4922 12.4922L95.1172 16.0469C95.1172 16.0859 95.1172 16.0859 95.1172 16.125C95.1172 16.3984 94.9219 16.5938 94.6484 16.5938C94.5703 16.5938 94.4922 16.5938 94.4141 16.5547L91.25 14.875L88.0469 16.5547C87.9688 16.5938 87.8906 16.5938 87.8125 16.5938C87.5391 16.5938 87.3438 16.3984 87.3438 16.125C87.3438 16.0859 87.3438 16.0859 87.3438 16.0469L87.9688 12.4922L85.3906 9.99219C85.3125 9.91406 85.2344 9.79688 85.2344 9.64062C85.2344 9.40625 85.4297 9.21094 85.6641 9.17188L89.2188 8.66406L90.8203 5.42188C90.8984 5.26562 91.0547 5.1875 91.25 5.1875C91.4062 5.1875 91.5625 5.26562 91.6406 5.42188L93.2422 8.66406L96.8359 9.17188C97.0312 9.21094 97.2266 9.40625 97.2266 9.64062C97.2266 9.79688 97.1484 9.91406 97.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                  </svg>(1 review)
+                </div>
+                <div class="card-desc">IN HAC HABITASSE PLATEA DICTUMST TEMPOR VET </div>
+                <div class="price">$125.00</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="tranding-card">
+              <div class="card-image">
+                <img src="./image/card2.png" />
+                <div class="hot">Hot</div>
+              </div>
+              <div class="card-content">
+                <div class="review-icon">
+                  <svg
+                    width="99"
+                    height="18"
+                    viewBox="0 0 99 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M17.0703 9.99219L14.4922 12.4922L15.1172 16.0469C15.1172 16.0859 15.1172 16.0859 15.1172 16.125C15.1172 16.3984 14.9219 16.5938 14.6484 16.5938C14.5703 16.5938 14.4922 16.5938 14.4141 16.5547L11.25 14.875L8.04688 16.5547C7.96875 16.5938 7.89062 16.5938 7.8125 16.5938C7.53906 16.5938 7.34375 16.3984 7.34375 16.125C7.34375 16.0859 7.34375 16.0859 7.34375 16.0469L7.96875 12.4922L5.39062 9.99219C5.3125 9.91406 5.23438 9.79688 5.23438 9.64062C5.23438 9.40625 5.42969 9.21094 5.66406 9.17188L9.21875 8.66406L10.8203 5.42188C10.8984 5.26562 11.0547 5.1875 11.25 5.1875C11.4062 5.1875 11.5625 5.26562 11.6406 5.42188L13.2422 8.66406L16.8359 9.17188C17.0312 9.21094 17.2266 9.40625 17.2266 9.64062C17.2266 9.79688 17.1484 9.91406 17.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M37.0703 9.99219L34.4922 12.4922L35.1172 16.0469C35.1172 16.0859 35.1172 16.0859 35.1172 16.125C35.1172 16.3984 34.9219 16.5938 34.6484 16.5938C34.5703 16.5938 34.4922 16.5938 34.4141 16.5547L31.25 14.875L28.0469 16.5547C27.9688 16.5938 27.8906 16.5938 27.8125 16.5938C27.5391 16.5938 27.3438 16.3984 27.3438 16.125C27.3438 16.0859 27.3438 16.0859 27.3438 16.0469L27.9688 12.4922L25.3906 9.99219C25.3125 9.91406 25.2344 9.79688 25.2344 9.64062C25.2344 9.40625 25.4297 9.21094 25.6641 9.17188L29.2188 8.66406L30.8203 5.42188C30.8984 5.26562 31.0547 5.1875 31.25 5.1875C31.4062 5.1875 31.5625 5.26562 31.6406 5.42188L33.2422 8.66406L36.8359 9.17188C37.0312 9.21094 37.2266 9.40625 37.2266 9.64062C37.2266 9.79688 37.1484 9.91406 37.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M57.0703 9.99219L54.4922 12.4922L55.1172 16.0469C55.1172 16.0859 55.1172 16.0859 55.1172 16.125C55.1172 16.3984 54.9219 16.5938 54.6484 16.5938C54.5703 16.5938 54.4922 16.5938 54.4141 16.5547L51.25 14.875L48.0469 16.5547C47.9688 16.5938 47.8906 16.5938 47.8125 16.5938C47.5391 16.5938 47.3438 16.3984 47.3438 16.125C47.3438 16.0859 47.3438 16.0859 47.3438 16.0469L47.9688 12.4922L45.3906 9.99219C45.3125 9.91406 45.2344 9.79688 45.2344 9.64062C45.2344 9.40625 45.4297 9.21094 45.6641 9.17188L49.2188 8.66406L50.8203 5.42188C50.8984 5.26562 51.0547 5.1875 51.25 5.1875C51.4062 5.1875 51.5625 5.26562 51.6406 5.42188L53.2422 8.66406L56.8359 9.17188C57.0312 9.21094 57.2266 9.40625 57.2266 9.64062C57.2266 9.79688 57.1484 9.91406 57.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M77.0703 9.99219L74.4922 12.4922L75.1172 16.0469C75.1172 16.0859 75.1172 16.0859 75.1172 16.125C75.1172 16.3984 74.9219 16.5938 74.6484 16.5938C74.5703 16.5938 74.4922 16.5938 74.4141 16.5547L71.25 14.875L68.0469 16.5547C67.9688 16.5938 67.8906 16.5938 67.8125 16.5938C67.5391 16.5938 67.3438 16.3984 67.3438 16.125C67.3438 16.0859 67.3438 16.0859 67.3438 16.0469L67.9688 12.4922L65.3906 9.99219C65.3125 9.91406 65.2344 9.79688 65.2344 9.64062C65.2344 9.40625 65.4297 9.21094 65.6641 9.17188L69.2188 8.66406L70.8203 5.42188C70.8984 5.26562 71.0547 5.1875 71.25 5.1875C71.4062 5.1875 71.5625 5.26562 71.6406 5.42188L73.2422 8.66406L76.8359 9.17188C77.0312 9.21094 77.2266 9.40625 77.2266 9.64062C77.2266 9.79688 77.1484 9.91406 77.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M97.0703 9.99219L94.4922 12.4922L95.1172 16.0469C95.1172 16.0859 95.1172 16.0859 95.1172 16.125C95.1172 16.3984 94.9219 16.5938 94.6484 16.5938C94.5703 16.5938 94.4922 16.5938 94.4141 16.5547L91.25 14.875L88.0469 16.5547C87.9688 16.5938 87.8906 16.5938 87.8125 16.5938C87.5391 16.5938 87.3438 16.3984 87.3438 16.125C87.3438 16.0859 87.3438 16.0859 87.3438 16.0469L87.9688 12.4922L85.3906 9.99219C85.3125 9.91406 85.2344 9.79688 85.2344 9.64062C85.2344 9.40625 85.4297 9.21094 85.6641 9.17188L89.2188 8.66406L90.8203 5.42188C90.8984 5.26562 91.0547 5.1875 91.25 5.1875C91.4062 5.1875 91.5625 5.26562 91.6406 5.42188L93.2422 8.66406L96.8359 9.17188C97.0312 9.21094 97.2266 9.40625 97.2266 9.64062C97.2266 9.79688 97.1484 9.91406 97.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                  </svg>(1 review)
+                </div>
+                <div class="card-desc">IN HAC HABITASSE PLATEA DICTUMST TEMPOR VET </div>
+                <div class="price">$90.00</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="tranding-card">
+              <div class="card-image">
+                <img src="./image/card3.png" />
+                <div class="hot">Hot</div>
+              </div>
+              <div class="card-content">
+                <div class="review-icon">
+                  <svg
+                    width="99"
+                    height="18"
+                    viewBox="0 0 99 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M17.0703 9.99219L14.4922 12.4922L15.1172 16.0469C15.1172 16.0859 15.1172 16.0859 15.1172 16.125C15.1172 16.3984 14.9219 16.5938 14.6484 16.5938C14.5703 16.5938 14.4922 16.5938 14.4141 16.5547L11.25 14.875L8.04688 16.5547C7.96875 16.5938 7.89062 16.5938 7.8125 16.5938C7.53906 16.5938 7.34375 16.3984 7.34375 16.125C7.34375 16.0859 7.34375 16.0859 7.34375 16.0469L7.96875 12.4922L5.39062 9.99219C5.3125 9.91406 5.23438 9.79688 5.23438 9.64062C5.23438 9.40625 5.42969 9.21094 5.66406 9.17188L9.21875 8.66406L10.8203 5.42188C10.8984 5.26562 11.0547 5.1875 11.25 5.1875C11.4062 5.1875 11.5625 5.26562 11.6406 5.42188L13.2422 8.66406L16.8359 9.17188C17.0312 9.21094 17.2266 9.40625 17.2266 9.64062C17.2266 9.79688 17.1484 9.91406 17.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M37.0703 9.99219L34.4922 12.4922L35.1172 16.0469C35.1172 16.0859 35.1172 16.0859 35.1172 16.125C35.1172 16.3984 34.9219 16.5938 34.6484 16.5938C34.5703 16.5938 34.4922 16.5938 34.4141 16.5547L31.25 14.875L28.0469 16.5547C27.9688 16.5938 27.8906 16.5938 27.8125 16.5938C27.5391 16.5938 27.3438 16.3984 27.3438 16.125C27.3438 16.0859 27.3438 16.0859 27.3438 16.0469L27.9688 12.4922L25.3906 9.99219C25.3125 9.91406 25.2344 9.79688 25.2344 9.64062C25.2344 9.40625 25.4297 9.21094 25.6641 9.17188L29.2188 8.66406L30.8203 5.42188C30.8984 5.26562 31.0547 5.1875 31.25 5.1875C31.4062 5.1875 31.5625 5.26562 31.6406 5.42188L33.2422 8.66406L36.8359 9.17188C37.0312 9.21094 37.2266 9.40625 37.2266 9.64062C37.2266 9.79688 37.1484 9.91406 37.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M57.0703 9.99219L54.4922 12.4922L55.1172 16.0469C55.1172 16.0859 55.1172 16.0859 55.1172 16.125C55.1172 16.3984 54.9219 16.5938 54.6484 16.5938C54.5703 16.5938 54.4922 16.5938 54.4141 16.5547L51.25 14.875L48.0469 16.5547C47.9688 16.5938 47.8906 16.5938 47.8125 16.5938C47.5391 16.5938 47.3438 16.3984 47.3438 16.125C47.3438 16.0859 47.3438 16.0859 47.3438 16.0469L47.9688 12.4922L45.3906 9.99219C45.3125 9.91406 45.2344 9.79688 45.2344 9.64062C45.2344 9.40625 45.4297 9.21094 45.6641 9.17188L49.2188 8.66406L50.8203 5.42188C50.8984 5.26562 51.0547 5.1875 51.25 5.1875C51.4062 5.1875 51.5625 5.26562 51.6406 5.42188L53.2422 8.66406L56.8359 9.17188C57.0312 9.21094 57.2266 9.40625 57.2266 9.64062C57.2266 9.79688 57.1484 9.91406 57.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M77.0703 9.99219L74.4922 12.4922L75.1172 16.0469C75.1172 16.0859 75.1172 16.0859 75.1172 16.125C75.1172 16.3984 74.9219 16.5938 74.6484 16.5938C74.5703 16.5938 74.4922 16.5938 74.4141 16.5547L71.25 14.875L68.0469 16.5547C67.9688 16.5938 67.8906 16.5938 67.8125 16.5938C67.5391 16.5938 67.3438 16.3984 67.3438 16.125C67.3438 16.0859 67.3438 16.0859 67.3438 16.0469L67.9688 12.4922L65.3906 9.99219C65.3125 9.91406 65.2344 9.79688 65.2344 9.64062C65.2344 9.40625 65.4297 9.21094 65.6641 9.17188L69.2188 8.66406L70.8203 5.42188C70.8984 5.26562 71.0547 5.1875 71.25 5.1875C71.4062 5.1875 71.5625 5.26562 71.6406 5.42188L73.2422 8.66406L76.8359 9.17188C77.0312 9.21094 77.2266 9.40625 77.2266 9.64062C77.2266 9.79688 77.1484 9.91406 77.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M97.0703 9.99219L94.4922 12.4922L95.1172 16.0469C95.1172 16.0859 95.1172 16.0859 95.1172 16.125C95.1172 16.3984 94.9219 16.5938 94.6484 16.5938C94.5703 16.5938 94.4922 16.5938 94.4141 16.5547L91.25 14.875L88.0469 16.5547C87.9688 16.5938 87.8906 16.5938 87.8125 16.5938C87.5391 16.5938 87.3438 16.3984 87.3438 16.125C87.3438 16.0859 87.3438 16.0859 87.3438 16.0469L87.9688 12.4922L85.3906 9.99219C85.3125 9.91406 85.2344 9.79688 85.2344 9.64062C85.2344 9.40625 85.4297 9.21094 85.6641 9.17188L89.2188 8.66406L90.8203 5.42188C90.8984 5.26562 91.0547 5.1875 91.25 5.1875C91.4062 5.1875 91.5625 5.26562 91.6406 5.42188L93.2422 8.66406L96.8359 9.17188C97.0312 9.21094 97.2266 9.40625 97.2266 9.64062C97.2266 9.79688 97.1484 9.91406 97.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                  </svg>(1 review)
+                </div>
+                <div class="card-desc">IN HAC HABITASSE PLATEA DICTUMST TEMPOR VET </div>
+                <div class="price">$214.00</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="tranding-card">
+              <div class="card-image">
+                <img src="./image/card4.png" />
+                <div class="hot">Hot</div>
+              </div>
+              <div class="card-content">
+                <div class="review-icon">
+                  <svg
+                    width="99"
+                    height="18"
+                    viewBox="0 0 99 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M17.0703 9.99219L14.4922 12.4922L15.1172 16.0469C15.1172 16.0859 15.1172 16.0859 15.1172 16.125C15.1172 16.3984 14.9219 16.5938 14.6484 16.5938C14.5703 16.5938 14.4922 16.5938 14.4141 16.5547L11.25 14.875L8.04688 16.5547C7.96875 16.5938 7.89062 16.5938 7.8125 16.5938C7.53906 16.5938 7.34375 16.3984 7.34375 16.125C7.34375 16.0859 7.34375 16.0859 7.34375 16.0469L7.96875 12.4922L5.39062 9.99219C5.3125 9.91406 5.23438 9.79688 5.23438 9.64062C5.23438 9.40625 5.42969 9.21094 5.66406 9.17188L9.21875 8.66406L10.8203 5.42188C10.8984 5.26562 11.0547 5.1875 11.25 5.1875C11.4062 5.1875 11.5625 5.26562 11.6406 5.42188L13.2422 8.66406L16.8359 9.17188C17.0312 9.21094 17.2266 9.40625 17.2266 9.64062C17.2266 9.79688 17.1484 9.91406 17.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M37.0703 9.99219L34.4922 12.4922L35.1172 16.0469C35.1172 16.0859 35.1172 16.0859 35.1172 16.125C35.1172 16.3984 34.9219 16.5938 34.6484 16.5938C34.5703 16.5938 34.4922 16.5938 34.4141 16.5547L31.25 14.875L28.0469 16.5547C27.9688 16.5938 27.8906 16.5938 27.8125 16.5938C27.5391 16.5938 27.3438 16.3984 27.3438 16.125C27.3438 16.0859 27.3438 16.0859 27.3438 16.0469L27.9688 12.4922L25.3906 9.99219C25.3125 9.91406 25.2344 9.79688 25.2344 9.64062C25.2344 9.40625 25.4297 9.21094 25.6641 9.17188L29.2188 8.66406L30.8203 5.42188C30.8984 5.26562 31.0547 5.1875 31.25 5.1875C31.4062 5.1875 31.5625 5.26562 31.6406 5.42188L33.2422 8.66406L36.8359 9.17188C37.0312 9.21094 37.2266 9.40625 37.2266 9.64062C37.2266 9.79688 37.1484 9.91406 37.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M57.0703 9.99219L54.4922 12.4922L55.1172 16.0469C55.1172 16.0859 55.1172 16.0859 55.1172 16.125C55.1172 16.3984 54.9219 16.5938 54.6484 16.5938C54.5703 16.5938 54.4922 16.5938 54.4141 16.5547L51.25 14.875L48.0469 16.5547C47.9688 16.5938 47.8906 16.5938 47.8125 16.5938C47.5391 16.5938 47.3438 16.3984 47.3438 16.125C47.3438 16.0859 47.3438 16.0859 47.3438 16.0469L47.9688 12.4922L45.3906 9.99219C45.3125 9.91406 45.2344 9.79688 45.2344 9.64062C45.2344 9.40625 45.4297 9.21094 45.6641 9.17188L49.2188 8.66406L50.8203 5.42188C50.8984 5.26562 51.0547 5.1875 51.25 5.1875C51.4062 5.1875 51.5625 5.26562 51.6406 5.42188L53.2422 8.66406L56.8359 9.17188C57.0312 9.21094 57.2266 9.40625 57.2266 9.64062C57.2266 9.79688 57.1484 9.91406 57.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M77.0703 9.99219L74.4922 12.4922L75.1172 16.0469C75.1172 16.0859 75.1172 16.0859 75.1172 16.125C75.1172 16.3984 74.9219 16.5938 74.6484 16.5938C74.5703 16.5938 74.4922 16.5938 74.4141 16.5547L71.25 14.875L68.0469 16.5547C67.9688 16.5938 67.8906 16.5938 67.8125 16.5938C67.5391 16.5938 67.3438 16.3984 67.3438 16.125C67.3438 16.0859 67.3438 16.0859 67.3438 16.0469L67.9688 12.4922L65.3906 9.99219C65.3125 9.91406 65.2344 9.79688 65.2344 9.64062C65.2344 9.40625 65.4297 9.21094 65.6641 9.17188L69.2188 8.66406L70.8203 5.42188C70.8984 5.26562 71.0547 5.1875 71.25 5.1875C71.4062 5.1875 71.5625 5.26562 71.6406 5.42188L73.2422 8.66406L76.8359 9.17188C77.0312 9.21094 77.2266 9.40625 77.2266 9.64062C77.2266 9.79688 77.1484 9.91406 77.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                    <path
+                      d="M97.0703 9.99219L94.4922 12.4922L95.1172 16.0469C95.1172 16.0859 95.1172 16.0859 95.1172 16.125C95.1172 16.3984 94.9219 16.5938 94.6484 16.5938C94.5703 16.5938 94.4922 16.5938 94.4141 16.5547L91.25 14.875L88.0469 16.5547C87.9688 16.5938 87.8906 16.5938 87.8125 16.5938C87.5391 16.5938 87.3438 16.3984 87.3438 16.125C87.3438 16.0859 87.3438 16.0859 87.3438 16.0469L87.9688 12.4922L85.3906 9.99219C85.3125 9.91406 85.2344 9.79688 85.2344 9.64062C85.2344 9.40625 85.4297 9.21094 85.6641 9.17188L89.2188 8.66406L90.8203 5.42188C90.8984 5.26562 91.0547 5.1875 91.25 5.1875C91.4062 5.1875 91.5625 5.26562 91.6406 5.42188L93.2422 8.66406L96.8359 9.17188C97.0312 9.21094 97.2266 9.40625 97.2266 9.64062C97.2266 9.79688 97.1484 9.91406 97.0703 9.99219Z"
+                      fill="#991421"
+                    />
+                  </svg>(1 review)
+                </div>
+                <div class="card-desc">IN HAC HABITASSE PLATEA DICTUMST TEMPOR VET </div>
+                <div class="price">$180.00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Tranding Products ends here-->
+    <!--Finewine-sec-->
+    <section class="heritage-sec">
+      <div class="heritage-full">
+        <div class="container">
+          <div class="heritage-content">
+            <h2 class="title2">FINE WINE, SPIRITS & GOURMET SINCE 1968</h2>
+
+            <p>
+              Nullam quis ante. Pellentesque libero tincidunt et, tinciduntamet
+              est. In hac habitasse platea dictumst. Praesent nec nisi a purus
+              blandit viverra.
+            </p>
+           
+            <a  class="shopnow-btn" href="" >
+              DISCOVERY
+              
+            </a>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Clos Mary Section-->
+    <section class="closmary-sec">
+      <div class="container">
+        <div class="row">
+          <div class="col-5">
+            <div class="closmary-content-box">
+              <h2 class="title2">CLOS  MAREY-MONGE 2021VINTAGE</h2>
+              <p>A very rare vintage with limited availability, now on VIP pre-sale. Join the waitlist today! The very best of Burgundy. Available in 3 or 6-bottle collections at special prices.</p>
+              <div class="shopnow">
+                <a class="shopnow-btn">Shop Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-7">
+            <div class="closmary-image">
+              <img src="./image/closmary.png" alt="closmaryimage"/>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Clos Mary Section ends here-->
+    <!--Blog Section-->
+    <section class="blog-sec">
+      <div class="blog-full">
+        <div class="container">
+          <div class="blog-content">
+            <div class="semi-colon"><svg width="92" height="77" viewBox="0 0 92 77" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M73.5002 76.5C67.5002 76.5 62.7002 74.7 59.1002 71.1C55.7002 67.5 54.0002 62.3 54.0002 55.5C54.0002 42.7 56.8002 31.8 62.4002 22.8C68.2002 13.6 76.4002 5.99999 87.0002 -2.14577e-06L90.0002 4.49999C85.0002 7.9 80.7002 11.6 77.1002 15.6C73.5002 19.6 70.7002 24 68.7002 28.8C66.9002 33.6 66.0002 39 66.0002 45L75.0002 42C79.6002 42 83.5002 43.6 86.7002 46.8C89.9002 50 91.5002 53.9 91.5002 58.5C91.5002 63.7 89.8002 68 86.4002 71.4C83.0002 74.8 78.7002 76.5 73.5002 76.5ZM19.5002 76.5C13.5002 76.5 8.7002 74.7 5.1002 71.1C1.7002 67.5 0.000196144 62.3 0.000196144 55.5C0.000196144 42.7 2.8002 31.8 8.4002 22.8C14.2002 13.6 22.4002 5.99999 33.0002 -2.14577e-06L36.0002 4.49999C31.0002 7.9 26.7002 11.6 23.1002 15.6C19.5002 19.6 16.7002 24 14.7002 28.8C12.9002 33.6 12.0002 39 12.0002 45L21.0002 42C25.6002 42 29.5002 43.6 32.7002 46.8C35.9002 50 37.5002 53.9 37.5002 58.5C37.5002 63.7 35.8002 68 32.4002 71.4C29.0002 74.8 24.7002 76.5 19.5002 76.5Z" fill="#C0A483"/>
+              </svg>
+            </div>
+            <div class="dot">
+              <svg width="99" height="18" viewBox="0 0 99 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.0703 9.99219L14.4922 12.4922L15.1172 16.0469C15.1172 16.0859 15.1172 16.0859 15.1172 16.125C15.1172 16.3984 14.9219 16.5938 14.6484 16.5938C14.5703 16.5938 14.4922 16.5938 14.4141 16.5547L11.25 14.875L8.04688 16.5547C7.96875 16.5938 7.89062 16.5938 7.8125 16.5938C7.53906 16.5938 7.34375 16.3984 7.34375 16.125C7.34375 16.0859 7.34375 16.0859 7.34375 16.0469L7.96875 12.4922L5.39062 9.99219C5.3125 9.91406 5.23438 9.79688 5.23438 9.64062C5.23438 9.40625 5.42969 9.21094 5.66406 9.17188L9.21875 8.66406L10.8203 5.42188C10.8984 5.26562 11.0547 5.1875 11.25 5.1875C11.4062 5.1875 11.5625 5.26562 11.6406 5.42188L13.2422 8.66406L16.8359 9.17188C17.0312 9.21094 17.2266 9.40625 17.2266 9.64062C17.2266 9.79688 17.1484 9.91406 17.0703 9.99219Z" fill="#FFC107"/>
+              <path d="M37.0703 9.99219L34.4922 12.4922L35.1172 16.0469C35.1172 16.0859 35.1172 16.0859 35.1172 16.125C35.1172 16.3984 34.9219 16.5938 34.6484 16.5938C34.5703 16.5938 34.4922 16.5938 34.4141 16.5547L31.25 14.875L28.0469 16.5547C27.9688 16.5938 27.8906 16.5938 27.8125 16.5938C27.5391 16.5938 27.3438 16.3984 27.3438 16.125C27.3438 16.0859 27.3438 16.0859 27.3438 16.0469L27.9688 12.4922L25.3906 9.99219C25.3125 9.91406 25.2344 9.79688 25.2344 9.64062C25.2344 9.40625 25.4297 9.21094 25.6641 9.17188L29.2188 8.66406L30.8203 5.42188C30.8984 5.26562 31.0547 5.1875 31.25 5.1875C31.4062 5.1875 31.5625 5.26562 31.6406 5.42188L33.2422 8.66406L36.8359 9.17188C37.0312 9.21094 37.2266 9.40625 37.2266 9.64062C37.2266 9.79688 37.1484 9.91406 37.0703 9.99219Z" fill="#FFC107"/>
+              <path d="M57.0703 9.99219L54.4922 12.4922L55.1172 16.0469C55.1172 16.0859 55.1172 16.0859 55.1172 16.125C55.1172 16.3984 54.9219 16.5938 54.6484 16.5938C54.5703 16.5938 54.4922 16.5938 54.4141 16.5547L51.25 14.875L48.0469 16.5547C47.9688 16.5938 47.8906 16.5938 47.8125 16.5938C47.5391 16.5938 47.3438 16.3984 47.3438 16.125C47.3438 16.0859 47.3438 16.0859 47.3438 16.0469L47.9688 12.4922L45.3906 9.99219C45.3125 9.91406 45.2344 9.79688 45.2344 9.64062C45.2344 9.40625 45.4297 9.21094 45.6641 9.17188L49.2188 8.66406L50.8203 5.42188C50.8984 5.26562 51.0547 5.1875 51.25 5.1875C51.4062 5.1875 51.5625 5.26562 51.6406 5.42188L53.2422 8.66406L56.8359 9.17188C57.0312 9.21094 57.2266 9.40625 57.2266 9.64062C57.2266 9.79688 57.1484 9.91406 57.0703 9.99219Z" fill="#FFC107"/>
+              <path d="M77.0703 9.99219L74.4922 12.4922L75.1172 16.0469C75.1172 16.0859 75.1172 16.0859 75.1172 16.125C75.1172 16.3984 74.9219 16.5938 74.6484 16.5938C74.5703 16.5938 74.4922 16.5938 74.4141 16.5547L71.25 14.875L68.0469 16.5547C67.9688 16.5938 67.8906 16.5938 67.8125 16.5938C67.5391 16.5938 67.3438 16.3984 67.3438 16.125C67.3438 16.0859 67.3438 16.0859 67.3438 16.0469L67.9688 12.4922L65.3906 9.99219C65.3125 9.91406 65.2344 9.79688 65.2344 9.64062C65.2344 9.40625 65.4297 9.21094 65.6641 9.17188L69.2188 8.66406L70.8203 5.42188C70.8984 5.26562 71.0547 5.1875 71.25 5.1875C71.4062 5.1875 71.5625 5.26562 71.6406 5.42188L73.2422 8.66406L76.8359 9.17188C77.0312 9.21094 77.2266 9.40625 77.2266 9.64062C77.2266 9.79688 77.1484 9.91406 77.0703 9.99219Z" fill="#FFC107"/>
+              <path d="M97.0703 9.99219L94.4922 12.4922L95.1172 16.0469C95.1172 16.0859 95.1172 16.0859 95.1172 16.125C95.1172 16.3984 94.9219 16.5938 94.6484 16.5938C94.5703 16.5938 94.4922 16.5938 94.4141 16.5547L91.25 14.875L88.0469 16.5547C87.9688 16.5938 87.8906 16.5938 87.8125 16.5938C87.5391 16.5938 87.3438 16.3984 87.3438 16.125C87.3438 16.0859 87.3438 16.0859 87.3438 16.0469L87.9688 12.4922L85.3906 9.99219C85.3125 9.91406 85.2344 9.79688 85.2344 9.64062C85.2344 9.40625 85.4297 9.21094 85.6641 9.17188L89.2188 8.66406L90.8203 5.42188C90.8984 5.26562 91.0547 5.1875 91.25 5.1875C91.4062 5.1875 91.5625 5.26562 91.6406 5.42188L93.2422 8.66406L96.8359 9.17188C97.0312 9.21094 97.2266 9.40625 97.2266 9.64062C97.2266 9.79688 97.1484 9.91406 97.0703 9.99219Z" fill="#B9B6B6"/>
+              </svg>
+            </div>
+            <p>Blood bank canine teeth larnyax occupational
+              therapist onchologist optician plaque...
+            </p>
+            <div class="blogimage">
+              <img src="./image/blogimage.png" alt="blogimage"/>
+              ANN SMITH
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!--Wine Club Section-->
+    <!--<section class="wine-club-sec">
+      <div class="container">
+          <div class="wine-club-banner">
+            <div class="left-box">
+              <div class="left-box-border">
+                <div class="left-box-content">
+                  <h2 class="title2">WINE CLUB</h2>
+                  <p>WE WANT TO MAKE YOUR JOURNRY ENJOYABLE AS POSSIBLE AS WE DESIGNED OUR WIND CLUB IN YOUR MIND.</p>
+                  <div class="left-box-btn">
+                    <a class="learnmore-btn">Learn More</a>
+                  </div>                                                                                                          
+                </div>
+              </div>
+            </div>
+            <div class="right-box-image">
+              <img src="./image/wineclub.png" alt="wineclubimage"/>
+            </div>
+          </div>
+          
+        
+      </div>
+    </section>!-->
+    <!--Wine Club ends here-->
+    <!--Top Brands Section-->
+    <section class="brands-sec">
+      <div class="container">
+        <div class="brands-heading">
+          <h2 class="title2">TOP BRANDS</h2>
+          <div class="decor-line">
+            <img src="./assets/images/design.png" alt="" />
+          </div>
+        </div>
+
+        <div class="brands-row">
+          <div class="row">
+            <div class="col-3">
+              <div class="brand-col">
+                <img src="./image/winehouse.png" alt="brand" />
+              </div>
+            </div>
+
+            <div class="col-3">
+              <div class="brand-col">
+                <img src="./image/winery.png" alt="brand" />
+              </div>
+            </div>
+
+            <div class="col-3">
+              <div class="brand-col">
+                <img src="./image/premium.png" alt="brand" />
+              </div>
+            </div>
+
+            <div class="col-3">
+              <div class="brand-col">
+                <img src="./image/highclass.png" alt="brand" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Top Brands Section ends here-->
+    <!--Footer Section-->
+    <footer>
+      <div class="container">
+        <div class="signup-email-field">
+          <div class="sign-up">
+            <h3 class="title3">SIGN UP FOR OUR NEWSLETTERS</h3>
+            <p>Keep updated with the latest & greatest from our wonderful world of wine.</p>
+          </div>
+          <form class="email-input-form" action="">
+            <input type="email" name="email" id="email" placeholder="Your email address"/>
+            <div class="submit-btn">
+              <button type="submit">submit</button>
+            </div>
+          </form>
+        </div>
+        <div class="footer-section">
+          <div class="row">
+        
+            <div class="col-3">
+            <div class="footer-navigation">
+            <div class="footer-heading">CONTACT US</div>
+            <ul>
+              <li><a class="footer-links" href="">1501 Main St, ste 50</a></li>
+              <li><a class="footer-links" href="">Tewksbury MA 01876</a></li>
+              <li><a class="footer-links" href="">email@example.com</a></li>
+              <li><a class="footer-links" href="">+1 526 220 0459</a></li>
+              <li><a class="footer-links" href="">Mon-Fri: 8:00 - 21:00</a></li>
+              <li><a class="footer-links" href="">Sat: 8:00 - 21:00</a></li>
+              <li><a class="footer-links" href="">Sun: 8:00 - 21:00</a></li>
+            </ul>
+            </div>
+            </div>
+            <div class="col-2">
+              <div class="footer-navigation">
+              <div class="footer-heading">Customer Services</div>
+              <ul>
+              <li><a class="footer-links">Contact & FAQ</a></li>
+              <li><a class="footer-links">Track YOUR Order</a></li>
+              <li><a class="footer-links">Returns & Refunds</a></li>
+              <li><a class="footer-links">Shipping & Delivery</a></li>
+              <li><a class="footer-links">Interest Free Finance</a></li>
+              <li><a class="footer-links">Cipmoney</a></li>
+              
+              </ul>
+            </div>
+            </div>
+            <div class="col-2">
+            <div class="footer-navigation">
+              <div class="footer-heading">About US</div>
+              <ul>
+              <li><a class="footer-links">Our Story</a></li>
+              <li><a class="footer-links">Team</a></li>
+              <li><a class="footer-links">Press</a></li>
+              <li><a class="footer-links">Jobs</a></li>
+              <li><a class="footer-links">Blogs</a></li>
+              <li><a class="footer-links">Contacts</a></li>
+            
+              </ul>
+            </div>
+            </div>
+            <div class="col-2">
+            <div class="footer-navigation">
+              <div class="footer-heading">Discover More</div>
+              <ul>
+              <li><a class="footer-links">Twitter</a></li>
+              <li><a class="footer-links">Facebook</a></li>
+              <li><a class="footer-links">Instagram</a></li>
+              <li><a class="footer-links">Pinterest</a></li>
+              <li><a class="footer-links">Blogs</a></li>
+              
+            
+              </ul>
+            </div>
+            </div>
+            <div class="col-3">
+            <div class="footer-navigation">
+              <div class="footer-heading">Download Our App</div>
+              <div class="store-buttons">
+                <a class="store-btn" href="">
+                  <span class="icon">
+                    <svg width="30" height="36" viewBox="0 0 30 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24.5312 18.5156C24.5312 18.6719 24.2969 23.2812 29.375 25.7031C28.4375 28.5938 25.1562 35 21.3281 35C19.1406 35 17.8906 33.5938 15.3906 33.5938C12.8125 33.5938 11.4062 35 9.45312 35C5.70312 35.1562 2.10938 28.125 1.09375 25.2344C0.3125 23.0469 0 20.9375 0 18.9062C0 11.9531 4.60938 8.59375 8.98438 8.51562C11.0938 8.51562 13.75 10 14.9219 10C16.0156 10 19.0625 8.20312 21.875 8.4375C24.7656 8.67188 26.9531 9.76562 28.4375 11.875C25.8594 13.5156 24.5312 15.625 24.5312 18.5156ZM20.1562 5.70312C18.5938 7.5 16.7188 8.51562 14.6875 8.35938C14.5312 6.25 15.3125 4.29688 16.7188 2.73438C17.9688 1.32812 20.1562 0.15625 22.0312 0C22.0312 0.859375 22.2656 3.20312 20.1562 5.70312Z" fill="black"/>
+                    </svg>
+                  </span>
+                  <p class="text">
+                    <small>Download from</small>
+                    <strong>App Store</strong>
+                  </p>
+                </a>
+                <a class="google-btn" href="">
+                  <span class="icon">
+                    <svg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.5781 13.7695L21.0938 10.2539L4.62891 0.761719L17.5781 13.7695ZM1.28906 0L16.2891 15L1.28906 30C0.527344 29.6484 0 28.8867 0 27.9492V2.10938C0 1.17188 0.527344 0.410156 1.28906 0ZM26.1914 13.2422C27.3047 14.0625 27.3047 15.9961 26.25 16.8164L22.7344 18.8086L18.8672 15L22.7344 11.25L26.1914 13.2422ZM4.62891 29.2383L17.5781 16.2891L21.0938 19.8047L4.62891 29.2383Z" fill="black"/>
+                    </svg>
+                  </span>
+                  <p class="text">
+                    <small>get it on</small>
+                    <strong>Google Play</strong>
+                  </p>
+                </a>
+              </div>
+              
+              
+            
+            </div>
+            </div>
+            <div class="links">
+              <div class="social-links">
+                <a class="social-icon" href="#">
+                  <svg width="49" height="49" viewBox="0 0 49 49" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+              <rect width="49" height="49" rx="24.5" fill="#242629" fill-opacity="0.1"/>
+              <rect x="12.5" y="12.5" width="24" height="24" fill="url(#pattern0_54_164)"/>
+              <defs>
+              <pattern id="pattern0_54_164" patternContentUnits="objectBoundingBox" width="1" height="1">
+              <use xlink:href="#image0_54_164" transform="scale(0.0078125)"/>
+              </pattern>
+              <image id="image0_54_164" width="128" height="128" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAOxAAADsQH1g+1JAAAFHGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDI1LTA5LTAxVDExOjQ4OjI4KzA1OjMwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyNS0wOS0wMVQxMTo1Nzo0MCswNTozMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNS0wOS0wMVQxMTo1Nzo0MCswNTozMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo2YmIyMTJjZi1mYmQ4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"/>
+              </defs>
+                  </svg>
+                </a>
+                <a class="insta-icon" href="">
+                  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 0C19.3135 0.000197906 22 2.68641 22 6V16C22 19.3136 19.3135 21.9998 16 22H6C2.68629 22 0 19.3137 0 16V6C0 2.68629 2.68629 0 6 0H16ZM6 2C3.79086 2 2 3.79086 2 6V16C2 18.2091 3.79086 20 6 20H16C18.209 19.9998 20 18.209 20 16V6C20 3.79098 18.209 2.0002 16 2H6ZM8.74023 6.51855C9.67365 6.03429 10.7362 5.85651 11.7764 6.01074C12.8375 6.16812 13.8196 6.66335 14.5781 7.42188C15.3366 8.1804 15.8319 9.16257 15.9893 10.2236C16.1434 11.2637 15.9657 12.3264 15.4814 13.2598C14.9971 14.1931 14.2302 14.9501 13.291 15.4229C12.3518 15.8956 11.2872 16.0605 10.249 15.8936C9.21078 15.7265 8.25144 15.2357 7.50781 14.4922C6.76424 13.7486 6.27357 12.7892 6.10645 11.751C5.93948 10.7129 6.10447 9.64821 6.57715 8.70898C7.04997 7.76971 7.80684 7.00289 8.74023 6.51855ZM11.4834 7.98926C10.8592 7.8967 10.2212 8.00332 9.66113 8.29395C9.10107 8.58457 8.64696 9.04478 8.36328 9.6084C8.07971 10.1719 7.98084 10.8107 8.08105 11.4336C8.18135 12.0565 8.47576 12.632 8.92188 13.0781C9.36804 13.5242 9.9435 13.8187 10.5664 13.9189C11.1893 14.0191 11.8281 13.9203 12.3916 13.6367C12.9552 13.3531 13.4154 12.8989 13.7061 12.3389C13.9966 11.7789 14.1032 11.1407 14.0107 10.5166C13.9163 9.88013 13.619 9.29096 13.1641 8.83594C12.709 8.38091 12.1199 8.08374 11.4834 7.98926ZM16.5098 4.5C17.0619 4.5002 17.5098 4.94784 17.5098 5.5C17.5098 6.05216 17.0619 6.4998 16.5098 6.5H16.5C15.9477 6.5 15.5 6.05228 15.5 5.5C15.5 4.94772 15.9477 4.5 16.5 4.5H16.5098Z" fill="white"/>
+                  </svg>
+                </a>
+                <a class="fb-icon" href="">
+                  <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+              <rect width="26" height="26" fill="url(#pattern0_54_173)"/>
+              <defs>
+              <pattern id="pattern0_54_173" patternContentUnits="objectBoundingBox" width="1" height="1">
+              <use xlink:href="#image0_54_173" transform="scale(0.0078125)"/>
+              </pattern>
+              <image id="image0_54_173" width="128" height="128" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAOxAAADsQH1g+1JAAAFHGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDI1LTA5LTAxVDExOjQ3OjQ5KzA1OjMwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyNS0wOS0wMVQxMTo1ODoyNSswNTozMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNS0wOS0wMVQxMTo1ODoyNSswNTozMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDoxYTA1ZmM3Ni1jODEzLTc1NGEtYTA2Yy1lMTZiYmM3OTEzMDQiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MWEwNWZjNzYtYzgxMy03NTRhLWEwNmMtZTE2YmJjNzkxMzA0IiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6MWEwNWZjNzYtYzgxMy03NTRhLWEwNmMtZTE2YmJjNzkxMzA0Ij4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iY3JlYXRlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDoxYTA1ZmM3Ni1jODEzLTc1NGEtYTA2Yy1lMTZiYmM3OTEzMDQiIHN0RXZ0OndoZW49IjIwMjUtMDktMDFUMTE6NDc6NDkrMDU6MzAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCBDQyAyMDE5IChXaW5kb3dzKSIvPiA8L3JkZjpTZXE+IDwveG1wTU06SGlzdG9yeT4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz5TU2daAAADsklEQVR4nO3dz4vMcRzH8eewiyyx20Z+RHZdHElSfpw2xcnWUi6ilKPLXkS5+hOUi5Ja2gOKgwMlRwflILngwIVkHXY3yzh8KcbS/Ph85vOZz+v1OO98vu+ZeX5nd77zne/W6vU6pmtJ6gEsLQcgzgGIcwDiHIA4ByDOAYhzAOIcgDgHIM4BiOtLPUCPWQksb+N2X4CFwLME4QD+NgDsA/YAu4BtwFZgsIM1F4D7wHFgvtMBQ6r500Cg2rOPARPAGLAi0nZOAtcjrd0W9VeAYWASOAus7cL2RruwjZaoBtAHnAMuAau7vN2sZDdQF4wCU8Du1IPkQC2AMWAaWJN6kFwoHQeYAO7hJ/8PKgEcAm4Ay1IPkhuFALYDN/GTv6jSA+gHbtGdt3g9qfQAJoGdqYfIWckBbAQuph4idyUHcIHqEK/9R6kBDAKnUg/RC0oN4DTe+5tSagDjqQfoFSUGMATsTT1ErygxgMPk+xnHTOoBGpUYwIHUA/xDHXiYeohGue4pndgRef1vwCuqvXmxPXrm58/87j1wB3gad7TWOYDmzVOdQHIF+BxpG11X2jmBQ8DHSGuPA7cjrZ1MaX8DDEda9wkFPvlQXgCrIq37INK6yTmA5ryNtG5ypQUQ6/DvXKR1kystgFj3p/FtXTFKCyCW76kHiMUBNMevAOL8CiDOAYirpR4gFgfQnGIfp2LvWGBLUw8QiwNoTrGPU7F3LLBiH6dczwfop/oe/0CLt9seYRaAo8BIm7edBZ4Dj4JNE1CO5wOMUD1YW1IPEthl4HzqIRrl+NJ2hvKefMj0iyo5BrA59QCRrCfD4wk5BlDqW64aDsBy4wDEOQBxDkCcAxDnAMQ5AHEOQJwDEOcAxDkAcQ5AnAMQ5wDE5RhAdlfSCuQTGX7BJMcAHqceIJIsLzKR40mhU1SXVDtI65d82QDsDz4R3AVetHnbWaqrik2HGyecHE8K7cQRqv8LFNoJqjCLk+OvAOsiByDOAYhzAOIcgDgHIM4BiHMA4hyAOAcgzgGIcwDiHIA4ByDOAYhzAOIcgDgHIM4BiHMA4hyAOAcgzgGIcwDiHIA4ByDOAYhzAOIcgDgHIM4BiHMA4hyAOAcgzgGIcwDiHIA4ByDOAYhzAOJKC2Ah0rpzkdZNrrQA3kRa93WkdZMrLYCXwNWA69WBa8CzgGtmpbRrBf+yDthEZ4F/Bd4BH4JMlKlSA7AmlfYrwFrkAMQ5AHEOQJwDEOcAxDkAcQ5AnAMQ5wDEOQBxPwC6umB8q1GalgAAAABJRU5ErkJggg=="/>
+              </defs>
+                  </svg>
+                </a>
+                <a class="pin-icon">
+                  <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+              <rect width="21" height="21" fill="url(#pattern0_54_175)"/>
+              <defs>
+              <pattern id="pattern0_54_175" patternContentUnits="objectBoundingBox" width="1" height="1">
+              <use xlink:href="#image0_54_175" transform="scale(0.0078125)"/>
+              </pattern>
+              <image id="image0_54_175" width="128" height="128" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAOKAAADigGnjPUfAAAFHGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDI1LTA5LTAxVDExOjQ3OjIxKzA1OjMwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyNS0wOS0wMVQxMTo1OTo1OCswNTozMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNS0wOS0wMVQxMTo1OTo1OCswNTozMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDoxODg3ZTE1Ni0xYTMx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"/>
+              </defs>
+                  </svg>
+                </a>
+            
+              </div>
+            
+            </div>
+            <div class="line">
+              <svg width="1920" height="1" viewBox="0 0 1920 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line y1="0.5" x2="1932" y2="0.5" stroke="white"/>
+              </svg>
+        
+            </div>
+            <div class="footer-bottom">
+            <div class="container">
+              <div class="row">
+              <div class="footer-logo">
+                <a class="logo" href="">
+                  <img src="./image/navlogo.png"/>
+                </a>
+              </div>
+              <div class="footer-right">
+                <div class="footer-btn">
+                  <button>
+                  <svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                  <rect x="0.5" y="0.5" width="26" height="26" fill="url(#pattern0_54_181)" stroke="black"/>
+                  <defs>
+                  <pattern id="pattern0_54_181" patternContentUnits="objectBoundingBox" width="1" height="1">
+                  <use xlink:href="#image0_54_181" transform="scale(0.0277778)"/>
+                  </pattern>
+                  <image id="image0_54_181" width="36" height="36" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyhpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQ1IDc5LjE2MzQ5OSwgMjAxOC8wOC8xMy0xNjo0MDoyMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6RTU4MUU2N0FDRjdEMTFFQzgzOEZBQjRDRDcyNDA3MzUiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6RTU4MUU2NzlDRjdEMTFFQzgzOEZBQjRDRDcyNDA3MzUiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTUgKE1hY2ludG9zaCkiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDo2NjAwOTFGQzIzOTcxMUU4QjhDRUY4OEIwOTUxNjM4RCIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDo2NjAwOTFGRDIzOTcxMUU4QjhDRUY4OEIwOTUxNjM4RCIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PtNyfmYAAARXSURBVHja7FhZbFRlFP7uOvt02ukyoLckXRWE2FKsSFwq9QHlxZpUhAQ0aTUaDT6o0URqQkkwRuTBYBPCQ18MSxsVCxZFAzaiQUAaQMFQ7TKMnU636Sx37szcxXOvW+LrrXEeepJ/5p97/5z/yznfd87/D2MYBgrJWBSYLQFaAmTX+JYnPusioRUzDPIMfRi6AVN3NMVfAjTnpun0gLV+mC91KIwI1eBwUD6ABu0G0ozfDhaBxjxPzp9Py/liUeB0j4dDMpWHrhnwennkcgaUrAqfV7DApeidxy1AFBgsJFTAJYAlDyY46DSg2c3WPJ/O5J0eN+/QKDLz8SwcDhY8x0JRNJgR87h4ApkDz7MI+EUoOQ2JlAq/T8BMRofIMeBmY4R2AgwbsJsxJ7+swp08fKAl0HdyFC++8R2OHWzBHbVF2PTUF9jaVoWOrfV4eucQ3BSNT3o34s29F3HqbAR9hx7GkYEw3un5Ean2Z4CQjJwq2gWU5B0ii9hsBtFomphhwOngKDUq5ucUZClKaVm1SCTSurFwCrEZxUqpLGvIphTkk2lonR1AMZBbBFIzD7WdnJickqUMbX5byAOBZ6yNvT4RwYCIaCwDjlJYXubE9EwG5rpQhRtqXsetKQXFRSI+3F2HBonDnG5btGF+ZlZB5e1e7OxchbPnoug98jP2vL4WLIHY13MN29qqUVvtx579l1FbFUDntjr0Hr1J4BTs774XJ4amkXihkyg5AifntS/7HIX/7ruCeGyjhEvDM9BIKM9tvxMjowm80nUBrQ8ux4Z1Fdj93jAaaN3mRypxuP8XBIsc2LK5EiOTOcRvjJKnGDhXDHZbNXPPpuMTiaQq1VT5LM6MjCUhLfcgRCm6fG0OvMBiVX0AtyYzFBUZjavLEJ1KYzycRF19KRhKcff6WTRX6VjIcHYBhXkv1ZX7m5fh/A8xEJfwaKuEKdr40tVZ3NdUTmWAx+kzEdTX+NH6QDU+PTUOp5PH9i11GBgcJ3LnIRxqBxxAdjEqdUnAgXffWoePyfmTz57BjvYaikIQNU1HsXZ1KV7qWInHd3xFNQbofrURXqpLx47/iu7XGrFmZQle7voe6cFzQK1I+WfsA5omUr/9/hVcvxlHRZkLHw2M4suhiKWsr7+dpNpiIE6F0dzKJPk356NUHHXs++AKro5lIRb54Ny7iyr1dTjttY4/OFS/oZ9kn5H81B7Ky12IRNLI5TVIkg+JRBbxeA6hkMtqHdHfZARLnfB4BISJQ6zXC3+JG32xXWhShiEzxbZlzwx8PjZBzUj6m41/Rt0EwFiN1PjXw3+WqdR+dJo1qT+hRF+g7izaB0RnagIEyY6XOA1lcc4yYX764gXbXjhYIsNiXBcYeUWR7QgtooV5aGphnRiV/tOFBUhtXl9YgPjBEwUFiEmvWTFP34ECwRPnjWCZWULMvqgXwJVM4SlpPbAOoMj/z4CsaxCz9O/HEqAlQP+x/S7AAJVdugCuAeYxAAAAAElFTkSuQmCC"/>
+                  </defs>
+                  </svg><span>Eng/USD</span>
+                  </button>
+                </div>
+                <div class="payments">
+                  <a class="payments-link" href="">
+                    <img src="./image/payments.png"/>
+                  </a>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+        
+      </div>
+    </footer>
+  </body>
+</html>
